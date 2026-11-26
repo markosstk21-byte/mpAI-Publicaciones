@@ -829,5 +829,155 @@
       "carrusel-dia-54/slide-08.png"
     ],
     "pie": "Todo el mundo pregunta cómo cumplir el Reglamento de IA. Casi nadie puede contestar a la pregunta anterior: ¿qué IA usa tu empresa ahora mismo?\n\nEn la lista oficial suele salir el chatbot de la web y poco más. Fuera de la lista están el ChatGPT personal del comercial, el resumen automático que trae el CRM, el corrector del correo y la herramienta que usa tu gestoría con tus datos.\n\nNo puedes avisar, marcar ni controlar lo que no sabes que está ahí.\n\nEl inventario es una hoja de cálculo con cuatro columnas: quién la contrató, qué datos ve, qué decide sola y quién revisa lo que decide. Mientras lo haces conviene mirar tres cosas: dos herramientas que hacen lo mismo, una que ya no usa nadie y se sigue pagando, y alguna con acceso a datos de clientes que nadie aprobó.\n\nNo depende de ninguna fecha, no hay que contratar nada y es lo primero que habría que hacer.\n\nMarco · MPAI Technologies\nAutomatización y agentes de IA para pymes.\n\n#automatizacion #inteligenciaartificial #pymes #asesorias #productividad"
+  },
+  "2026-11-27": {
+    "dia": 55,
+    "tema": "Tres modelos nuevos en diez días",
+    "imagenes": [
+      "carrusel-dia-55/slide-01.png",
+      "carrusel-dia-55/slide-02.png",
+      "carrusel-dia-55/slide-03.png",
+      "carrusel-dia-55/slide-04.png",
+      "carrusel-dia-55/slide-05.png",
+      "carrusel-dia-55/slide-06.png",
+      "carrusel-dia-55/slide-07.png",
+      "carrusel-dia-55/slide-08.png"
+    ],
+    "pie": "En diez días han salido tres modelos nuevos: Claude Fable 5.2 (Anthropic, 9 de noviembre), GPT-6.2 Astra y Sol (OpenAI, 17 de noviembre) y Gemini 4 Neon (Google, 18 de noviembre).\n\nLos tres prometen más capacidad, y los tres lo demuestran con resultados que publica el propio fabricante.\n\nLo que ninguno puede contestar es si tu proceso de hoy va mejor con ellos. Eso solo lo dicen tus casos.\n\nLo que yo hago antes de cambiar el modelo de un flujo que ya funciona:\n\n1. Juntar 20 casos reales con su respuesta buena\n2. Pasarlos por el modelo actual y por el nuevo\n3. Cambiar solo si acierta más o cuesta menos\n\nSi no mejora en tus casos, el lanzamiento es una noticia, no una decisión.\n\nMarco · MPAI Technologies\nAutomatización y agentes de IA para pymes.\n\n#automatizacion #inteligenciaartificial #pymes #asesorias #productividad"
+  },
+  "2026-11-30": {
+    "dia": 56,
+    "tema": "Ni el fabricante te recomienda su modelo más caro",
+    "imagenes": [
+      "carrusel-dia-56/slide-01.png",
+      "carrusel-dia-56/slide-02.png",
+      "carrusel-dia-56/slide-03.png",
+      "carrusel-dia-56/slide-04.png",
+      "carrusel-dia-56/slide-05.png",
+      "carrusel-dia-56/slide-06.png",
+      "carrusel-dia-56/slide-07.png",
+      "carrusel-dia-56/slide-08.png"
+    ],
+    "pie": "Dato curioso de los lanzamientos de noviembre: los propios fabricantes no te recomiendan su modelo más caro para todo.\n\nAnthropic presentó Claude Fable 5.2 —8 dólares por millón de tokens de entrada y 40 por millón de salida— y en el mismo anuncio recomienda empezar por Claude Opus 5.5, al que llama su modelo más sólido para el día a día.\n\nOpenAI sacó GPT-6.2 en dos versiones: Astra para proyectos largos y difíciles, y Sol para el trabajo de cada día a menor coste.\n\n(Un token es un trozo de palabra. Se paga por lo que el modelo lee y por lo que escribe.)\n\nEl modelo caro compensa en análisis largos, programación compleja o tareas donde un error sale caro. Para clasificar correos, sacar datos de una factura o responder preguntas frecuentes, sobra.\n\nEl mejor modelo es el más barato que acierta tu tarea. Y cada paso de un flujo puede usar uno distinto.\n\nMarco · MPAI Technologies\nAutomatización y agentes de IA para pymes.\n\n#automatizacion #inteligenciaartificial #pymes #asesorias #productividad"
+  },
+  "2026-12-01": {
+    "dia": 57,
+    "tema": "La ley española de IA ha caducado",
+    "imagenes": [
+      "carrusel-dia-57/slide-01.png",
+      "carrusel-dia-57/slide-02.png",
+      "carrusel-dia-57/slide-03.png",
+      "carrusel-dia-57/slide-04.png",
+      "carrusel-dia-57/slide-05.png",
+      "carrusel-dia-57/slide-06.png",
+      "carrusel-dia-57/slide-07.png",
+      "carrusel-dia-57/slide-08.png"
+    ],
+    "pie": "La ley española de inteligencia artificial ha caducado antes de aprobarse.\n\nEl Proyecto de Ley Orgánica para el buen uso y la gobernanza de la inteligencia artificial llegó al Congreso en mayo de 2026. Con la disolución de las Cortes, decayó: la ficha del expediente en el Congreso lo marca como «Caducado» desde el 6 de octubre. Si el próximo Gobierno quiere esa ley, tendrá que volver a presentarla.\n\nLo que no ha caducado es el Reglamento Europeo de IA (Reglamento UE 2024/1689). Un reglamento europeo se aplica directamente, sin esperar a una ley nacional.\n\nTraducido: avisar de que se habla con un bot y marcar el contenido generado con IA siguen siendo obligaciones tuyas, haya o no ley española.\n\nQue no haya ley española no significa que no haya norma.\n\nMarco · MPAI Technologies\nAutomatización y agentes de IA para pymes.\n\n#automatizacion #inteligenciaartificial #pymes #asesorias #productividad"
+  },
+  "2026-12-02": {
+    "dia": 58,
+    "tema": "Hoy se acaba el margen",
+    "imagenes": [
+      "carrusel-dia-58/slide-01.png",
+      "carrusel-dia-58/slide-02.png",
+      "carrusel-dia-58/slide-03.png",
+      "carrusel-dia-58/slide-04.png",
+      "carrusel-dia-58/slide-05.png",
+      "carrusel-dia-58/slide-06.png",
+      "carrusel-dia-58/slide-07.png",
+      "carrusel-dia-58/slide-08.png"
+    ],
+    "pie": "Hoy, 2 de diciembre de 2026, se acaba un margen del Reglamento Europeo de IA.\n\nEl artículo 50.2 obliga a que lo generado por una máquina salga marcado como generado por una máquina. Los sistemas que ya estaban en el mercado antes del 2 de agosto de 2026 tenían hasta hoy. Desde mañana, cumplen como todos.\n\nEl marcado técnico lo pone el proveedor de la herramienta. Tu parte es saber cuáles usas y comprobar que lo hacen.\n\nDónde mirar primero: las imágenes de tu web y tus redes, los correos que redacta un asistente, las respuestas de tu chatbot y cualquier voz o audio sintético.\n\nLo que puedes hacer hoy mismo: la lista de herramientas, un correo a cada proveedor preguntando si marcan el contenido, y guardar las respuestas con fecha.\n\nUna respuesta por escrito vale más que una promesa en su web.\n\nMarco · MPAI Technologies\nAutomatización y agentes de IA para pymes.\n\n#automatizacion #inteligenciaartificial #pymes #asesorias #productividad"
+  },
+  "2026-12-03": {
+    "dia": 59,
+    "tema": "50 millones de agentes registrados",
+    "imagenes": [
+      "carrusel-dia-59/slide-01.png",
+      "carrusel-dia-59/slide-02.png",
+      "carrusel-dia-59/slide-03.png",
+      "carrusel-dia-59/slide-04.png",
+      "carrusel-dia-59/slide-05.png",
+      "carrusel-dia-59/slide-06.png",
+      "carrusel-dia-59/slide-07.png",
+      "carrusel-dia-59/slide-08.png"
+    ],
+    "pie": "Más de 50 millones de agentes registrados en Microsoft Agent 365 desde su lanzamiento en mayo. Es la cifra que dio Microsoft en Ignite 2026.\n\nLa novedad que más me interesa no es la cifra: es que ahora detecta los agentes que corren en el ordenador de cada empleado —Claude Code, ChatGPT Desktop, Claude Desktop— y los mete en el registro.\n\nSi hace falta una herramienta para encontrar los agentes de una empresa, es que nadie llevaba la cuenta.\n\nUna pyme no necesita Agent 365 para esto. Necesita una hoja de cálculo con cuatro columnas:\n\n1. Quién lo puso en marcha\n2. Qué datos ve\n3. Qué hace sin preguntar\n4. Quién revisa lo que hace\n\nUna tarde y la lista está hecha. El problema no es tener agentes: es no saber cuántos.\n\nMarco · MPAI Technologies\nAutomatización y agentes de IA para pymes.\n\n#automatizacion #inteligenciaartificial #pymes #asesorias #productividad"
+  },
+  "2026-12-04": {
+    "dia": 60,
+    "tema": "¿Cuánto te rinde lo que gastas en IA?",
+    "imagenes": [
+      "carrusel-dia-60/slide-01.png",
+      "carrusel-dia-60/slide-02.png",
+      "carrusel-dia-60/slide-03.png",
+      "carrusel-dia-60/slide-04.png",
+      "carrusel-dia-60/slide-05.png",
+      "carrusel-dia-60/slide-06.png",
+      "carrusel-dia-60/slide-07.png",
+      "carrusel-dia-60/slide-08.png"
+    ],
+    "pie": "Microsoft ha presentado en Ignite un panel para saber dónde está dando valor lo que una empresa gasta en IA. Está en vista previa y es para empresas grandes.\n\nPero la pregunta vale igual para una pyme: ¿cuánto te rinde lo que gastas en IA?\n\nYo pido tres números por cada automatización:\n\n1. Cuánto cuesta cada ejecución\n2. Cuántas veces se ejecuta al mes\n3. Cuántas horas de trabajo te ahorra\n\nLa cuenta: coste por ejecución por ejecuciones al mes, contra horas ahorradas por lo que cuesta esa hora. Si no sale, se apaga.\n\nY la otra novedad que pasa desapercibida: límites de gasto y alertas. Si tu proveedor te deja poner un tope, ponlo esta semana.\n\nLo que no se mide se paga igual.\n\nMarco · MPAI Technologies\nAutomatización y agentes de IA para pymes.\n\n#automatizacion #inteligenciaartificial #pymes #asesorias #productividad"
+  },
+  "2026-12-07": {
+    "dia": 61,
+    "tema": "Agentes que no se apagan",
+    "imagenes": [
+      "carrusel-dia-61/slide-01.png",
+      "carrusel-dia-61/slide-02.png",
+      "carrusel-dia-61/slide-03.png",
+      "carrusel-dia-61/slide-04.png",
+      "carrusel-dia-61/slide-05.png",
+      "carrusel-dia-61/slide-06.png",
+      "carrusel-dia-61/slide-07.png",
+      "carrusel-dia-61/slide-08.png"
+    ],
+    "pie": "Los agentes ya no esperan a que les escribas.\n\nOpenAI presentó el 29 de septiembre los dots: agentes que siguen trabajando cuando cierras el chat, cada uno con su propio ordenador en la nube, conectados a más de 4.000 aplicaciones y accesibles desde ChatGPT, Slack o Teams.\n\nLo más útil del anuncio no es lo que hacen, sino cómo se controlan. Cada acción va a una de tres reglas: permitir, pedir aprobación o bloquear.\n\nY un aviso que da la propia OpenAI: pueden equivocarse, y el trabajo con consecuencias hay que revisarlo siempre.\n\nUn agente que trabaja solo necesita reglas antes que tareas. El miércoles publico la plantilla para decidir qué puede hacer el tuyo sin preguntarte.\n\nMarco · MPAI Technologies\nAutomatización y agentes de IA para pymes.\n\n#automatizacion #inteligenciaartificial #pymes #asesorias #productividad"
+  },
+  "2026-12-08": {
+    "dia": 62,
+    "tema": "Un agente con contraseña es un empleado más",
+    "imagenes": [
+      "carrusel-dia-62/slide-01.png",
+      "carrusel-dia-62/slide-02.png",
+      "carrusel-dia-62/slide-03.png",
+      "carrusel-dia-62/slide-04.png",
+      "carrusel-dia-62/slide-05.png",
+      "carrusel-dia-62/slide-06.png",
+      "carrusel-dia-62/slide-07.png",
+      "carrusel-dia-62/slide-08.png"
+    ],
+    "pie": "Los grandes ya tratan a los agentes como a empleados.\n\nOpenAI configura sus agentes especialistas con identidad, credenciales y accesos propios. Microsoft asigna a cada agente conectado una identidad propia en Entra, su sistema de cuentas.\n\nEn una pyme no hace falta nada de eso para aplicar la idea. Un agente que entra en tu correo o en tu CRM necesita lo mismo que una persona:\n\n· Alta: una cuenta propia (nunca la tuya), solo los permisos que necesita y un responsable con nombre\n· Baja: el día que deja de usarse, se le quitan las claves\n\nLo que no se hace: darle tu usuario y contraseña, compartir una clave entre varios agentes o dejarlo activo cuando ya no se usa.\n\nSi nadie responde de un agente, respondes tú.\n\nMarco · MPAI Technologies\nAutomatización y agentes de IA para pymes.\n\n#automatizacion #inteligenciaartificial #pymes #asesorias #productividad"
+  },
+  "2026-12-09": {
+    "dia": 63,
+    "tema": "Qué puede hacer tu agente sin preguntarte",
+    "imagenes": [
+      "carrusel-dia-63/slide-01.png",
+      "carrusel-dia-63/slide-02.png",
+      "carrusel-dia-63/slide-03.png",
+      "carrusel-dia-63/slide-04.png",
+      "carrusel-dia-63/slide-05.png",
+      "carrusel-dia-63/slide-06.png",
+      "carrusel-dia-63/slide-07.png",
+      "carrusel-dia-63/slide-08.png"
+    ],
+    "pie": "Antes de encender un agente, una hoja con tres columnas.\n\nPermitir — lo hace sin preguntar: leer la agenda, clasificar los correos que entran, preparar un borrador.\n\nPedir aprobación — espera tu visto bueno: enviar un presupuesto, cambiar una cita, escribir a un cliente por primera vez.\n\nBloquear — no lo hace nunca: pagar o devolver dinero, borrar datos, cambiar contraseñas o permisos.\n\nEs el mismo esquema que traen los agentes nuevos de OpenAI, y funciona igual con cualquier otro.\n\nLa regla para cuando dudes: si un error no se puede deshacer, va a aprobación o a bloqueo. Nunca a permitir.\n\nLo irreversible no se automatiza sin una persona delante.\n\nMarco · MPAI Technologies\nAutomatización y agentes de IA para pymes.\n\n#automatizacion #inteligenciaartificial #pymes #asesorias #productividad"
+  },
+  "2026-12-10": {
+    "dia": 64,
+    "tema": "Noviembre en cinco decisiones",
+    "imagenes": [
+      "carrusel-dia-64/slide-01.png",
+      "carrusel-dia-64/slide-02.png",
+      "carrusel-dia-64/slide-03.png",
+      "carrusel-dia-64/slide-04.png",
+      "carrusel-dia-64/slide-05.png",
+      "carrusel-dia-64/slide-06.png",
+      "carrusel-dia-64/slide-07.png",
+      "carrusel-dia-64/slide-08.png"
+    ],
+    "pie": "Noviembre ha venido cargado. Lo resumo en cinco decisiones, no en cinco titulares:\n\n1. Tres modelos nuevos → no cambies nada sin probarlo antes con 20 casos tuyos\n2. Agentes que trabajan solos → tres columnas de permisos (permitir, aprobar, bloquear) antes de encender ninguno\n3. Registros de agentes → la lista de lo que usas, en una hoja, esta semana\n4. Paneles de gasto en IA → tres números por flujo y un límite de gasto en cada proveedor\n5. El margen del 2 de diciembre → un correo a cada proveedor preguntando si marca el contenido generado\n\nNinguna exige comprar nada. Todas exigen una tarde.\n\nLas novedades caducan. Las decisiones bien tomadas, no.\n\nMarco · MPAI Technologies\nAutomatización y agentes de IA para pymes.\n\n#automatizacion #inteligenciaartificial #pymes #asesorias #productividad"
   }
 }
