@@ -815,22 +815,7 @@
     ],
     "pie": "Llevo semanas leyendo que el Reglamento Europeo de IA «se ha retrasado». Conviene mirar qué se ha retrasado exactamente.\n\nEl Ómnibus Digital —Reglamento (UE) 2026/1744, en vigor desde el 27 de julio de 2026— aplaza las obligaciones de los sistemas de alto riesgo: el anexo III pasa al 2 de diciembre de 2027 y el anexo I al 2 de agosto de 2028. Alto riesgo es selección de personal, solvencia, seguros de vida y salud, educación, servicios públicos esenciales o biometría.\n\nLo que no se ha movido: las prácticas prohibidas, la alfabetización en IA, los modelos de uso general y la transparencia del artículo 50.\n\nTraducido a una pyme normal: avisar de que se habla con un bot y marcar el contenido generado por IA sigue siendo exigible desde el 2 de agosto de 2026.\n\n«Ya no hay prisa» se vende muy bien y para la mayoría es falso. Antes de relajarte, mira en cuál de los dos grupos estás.\n\nMarco · MPAI Technologies\nAutomatización y agentes de IA para pymes.\n\n#automatizacion #inteligenciaartificial #pymes #asesorias #legaltech"
   },
-  "2026-11-08": {
-    "dia": 54,
-    "tema": "La IA que nadie ha declarado",
-    "imagenes": [
-      "carrusel-dia-54/slide-01.png",
-      "carrusel-dia-54/slide-02.png",
-      "carrusel-dia-54/slide-03.png",
-      "carrusel-dia-54/slide-04.png",
-      "carrusel-dia-54/slide-05.png",
-      "carrusel-dia-54/slide-06.png",
-      "carrusel-dia-54/slide-07.png",
-      "carrusel-dia-54/slide-08.png"
-    ],
-    "pie": "Todo el mundo pregunta cómo cumplir el Reglamento de IA. Casi nadie puede contestar a la pregunta anterior: ¿qué IA usa tu empresa ahora mismo?\n\nEn la lista oficial suele salir el chatbot de la web y poco más. Fuera de la lista están el ChatGPT personal del comercial, el resumen automático que trae el CRM, el corrector del correo y la herramienta que usa tu gestoría con tus datos.\n\nNo puedes avisar, marcar ni controlar lo que no sabes que está ahí.\n\nEl inventario es una hoja de cálculo con cuatro columnas: quién la contrató, qué datos ve, qué decide sola y quién revisa lo que decide. Mientras lo haces conviene mirar tres cosas: dos herramientas que hacen lo mismo, una que ya no usa nadie y se sigue pagando, y alguna con acceso a datos de clientes que nadie aprobó.\n\nNo depende de ninguna fecha, no hay que contratar nada y es lo primero que habría que hacer.\n\nMarco · MPAI Technologies\nAutomatización y agentes de IA para pymes.\n\n#automatizacion #inteligenciaartificial #pymes #asesorias #productividad"
-  },
-  "2026-11-27": {
+  "2026-11-28": {
     "dia": 55,
     "tema": "Tres modelos nuevos en diez días",
     "imagenes": [
@@ -844,6 +829,21 @@
       "carrusel-dia-55/slide-08.png"
     ],
     "pie": "En diez días han salido tres modelos nuevos: Claude Fable 5.2 (Anthropic, 9 de noviembre), GPT-6.2 Astra y Sol (OpenAI, 17 de noviembre) y Gemini 4 Neon (Google, 18 de noviembre).\n\nLos tres prometen más capacidad, y los tres lo demuestran con resultados que publica el propio fabricante.\n\nLo que ninguno puede contestar es si tu proceso de hoy va mejor con ellos. Eso solo lo dicen tus casos.\n\nLo que yo hago antes de cambiar el modelo de un flujo que ya funciona:\n\n1. Juntar 20 casos reales con su respuesta buena\n2. Pasarlos por el modelo actual y por el nuevo\n3. Cambiar solo si acierta más o cuesta menos\n\nSi no mejora en tus casos, el lanzamiento es una noticia, no una decisión.\n\nMarco · MPAI Technologies\nAutomatización y agentes de IA para pymes.\n\n#automatizacion #inteligenciaartificial #pymes #asesorias #productividad"
+  },
+  "2026-11-29": {
+    "dia": 54,
+    "tema": "La IA que nadie ha declarado",
+    "imagenes": [
+      "carrusel-dia-54/slide-01.png",
+      "carrusel-dia-54/slide-02.png",
+      "carrusel-dia-54/slide-03.png",
+      "carrusel-dia-54/slide-04.png",
+      "carrusel-dia-54/slide-05.png",
+      "carrusel-dia-54/slide-06.png",
+      "carrusel-dia-54/slide-07.png",
+      "carrusel-dia-54/slide-08.png"
+    ],
+    "pie": "Todo el mundo pregunta cómo cumplir el Reglamento de IA. Casi nadie puede contestar a la pregunta anterior: ¿qué IA usa tu empresa ahora mismo?\n\nEn la lista oficial suele salir el chatbot de la web y poco más. Fuera de la lista están el ChatGPT personal del comercial, el resumen automático que trae el CRM, el corrector del correo y la herramienta que usa tu gestoría con tus datos.\n\nNo puedes avisar, marcar ni controlar lo que no sabes que está ahí.\n\nEl inventario es una hoja de cálculo con cuatro columnas: quién la contrató, qué datos ve, qué decide sola y quién revisa lo que decide. Mientras lo haces conviene mirar tres cosas: dos herramientas que hacen lo mismo, una que ya no usa nadie y se sigue pagando, y alguna con acceso a datos de clientes que nadie aprobó.\n\nNo depende de ninguna fecha, no hay que contratar nada y es lo primero que habría que hacer.\n\nMarco · MPAI Technologies\nAutomatización y agentes de IA para pymes.\n\n#automatizacion #inteligenciaartificial #pymes #asesorias #productividad"
   },
   "2026-11-30": {
     "dia": 56,
