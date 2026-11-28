@@ -1,0 +1,34 @@
+name: Validar token de Instagram
+
+# Solo se lanza a mano. Hace una llamada de solo lectura (GET /me) con IG_TOKEN y muestra
+# el código HTTP y el nombre de la cuenta. No publica nada y nunca imprime el token.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: GET /me
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import json, os, sys, urllib.request, urllib.parse, urllib.error
+          token = os.environ.get("IG_TOKEN", "")
+          if not token:
+              print("IG_TOKEN vacío"); sys.exit(1)
+          url = "https://graph.instagram.com/v23.0/me?" + urllib.parse.urlencode(
+              {"fields": "user_id,username", "access_token": token})
+          try:
+              with urllib.request.urlopen(url, timeout=30) as r:
+                  d = json.loads(r.read().decode())
+                  print(f"HTTP {r.status} · username: {d.get('username')} · user_id presente: {'user_id' in d}")
+          except urllib.error.HTTPError as e:
+              cuerpo = json.loads(e.read().decode(errors="replace") or "{}").get("error", {})
+              print(f"HTTP {e.code} · código {cuerpo.get('code')} · {cuerpo.get('message')}")
+              sys.exit(1)
+          PY

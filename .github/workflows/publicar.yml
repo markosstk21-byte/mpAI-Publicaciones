@@ -32,7 +32,11 @@ jobs:
   publicar:
     runs-on: ubuntu-latest
     steps:
+      # ref: main y no el commit del disparo: una ejecución que espera en el cerrojo debe
+      # leer el registro.json que dejó la anterior. Sin esto puede publicar dos veces.
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-python@v5
         with:
