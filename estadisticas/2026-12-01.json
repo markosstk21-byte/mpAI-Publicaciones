@@ -1,0 +1,584 @@
+{
+  "generado": "2026-12-01T12:49:59+00:00",
+  "dias_cuenta": 7,
+  "dias_piezas": 30,
+  "cuenta": {
+    "reach": {
+      "valor": 71,
+      "desglose": null
+    },
+    "views": {
+      "valor": 230,
+      "desglose": null
+    },
+    "accounts_engaged": {
+      "valor": 3,
+      "desglose": null
+    },
+    "total_interactions": {
+      "valor": 15,
+      "desglose": null
+    },
+    "likes": {
+      "valor": 9,
+      "desglose": null
+    },
+    "comments": {
+      "valor": 0,
+      "desglose": null
+    },
+    "saves": {
+      "valor": 0,
+      "desglose": null
+    },
+    "shares": {
+      "valor": 0,
+      "desglose": null
+    },
+    "replies": {
+      "valor": 0,
+      "desglose": null
+    },
+    "profile_links_taps": {
+      "valor": 0,
+      "desglose": null
+    }
+  },
+  "piezas": [
+    {
+      "id": "18012257252785613",
+      "nombre": "Carrusel 57 · La ley española de IA ha caducado",
+      "tipo": "FEED",
+      "formato": "CAROUSEL_ALBUM",
+      "fecha": "2026-12-01T04:47:43+0000",
+      "enlace": "https://www.instagram.com/p/DgZJ-fXkVCe/",
+      "pie": "La ley española de inteligencia artificial ha caducado antes de aprobarse.\n\nEl P",
+      "metricas": {
+        "views": {
+          "valor": 24,
+          "desglose": null
+        },
+        "reach": {
+          "valor": 5,
+          "desglose": null
+        },
+        "likes": {
+          "valor": 0,
+          "desglose": null
+        },
+        "comments": {
+          "valor": 0,
+          "desglose": null
+        },
+        "saved": {
+          "valor": 0,
+          "desglose": null
+        },
+        "shares": {
+          "valor": 0,
+          "desglose": null
+        },
+        "total_interactions": {
+          "valor": 0,
+          "desglose": null
+        },
+        "profile_visits": {
+          "valor": 0,
+          "desglose": null
+        },
+        "follows": {
+          "valor": 0,
+          "desglose": null
+        }
+      },
+      "errores": {}
+    },
+    {
+      "id": "17917420524480734",
+      "nombre": "Carrusel 56 · Ni el fabricante te recomienda su modelo más caro",
+      "tipo": "FEED",
+      "formato": "CAROUSEL_ALBUM",
+      "fecha": "2026-11-30T23:57:09+0000",
+      "enlace": "https://www.instagram.com/p/DgYoveNFW9F/",
+      "pie": "Dato curioso de los lanzamientos de noviembre: los propios fabricantes no te rec",
+      "metricas": {
+        "views": {
+          "valor": 16,
+          "desglose": null
+        },
+        "reach": {
+          "valor": 7,
+          "desglose": null
+        },
+        "likes": {
+          "valor": 2,
+          "desglose": null
+        },
+        "comments": {
+          "valor": 0,
+          "desglose": null
+        },
+        "saved": {
+          "valor": 0,
+          "desglose": null
+        },
+        "shares": {
+          "valor": 0,
+          "desglose": null
+        },
+        "total_interactions": {
+          "valor": 4,
+          "desglose": null
+        },
+        "profile_visits": {
+          "valor": 0,
+          "desglose": null
+        },
+        "follows": {
+          "valor": 0,
+          "desglose": null
+        }
+      },
+      "errores": {}
+    },
+    {
+      "id": "18095099543237524",
+      "nombre": "Carrusel 54 · La IA que nadie ha declarado",
+      "tipo": "FEED",
+      "formato": "CAROUSEL_ALBUM",
+      "fecha": "2026-11-29T16:51:51+0000",
+      "enlace": "https://www.instagram.com/p/DgVTRoBG2xe/",
+      "pie": "Todo el mundo pregunta cómo cumplir el Reglamento de IA. Casi nadie puede contes",
+      "metricas": {
+        "views": {
+          "valor": 44,
+          "desglose": null
+        },
+        "reach": {
+          "valor": 14,
+          "desglose": null
+        },
+        "likes": {
+          "valor": 3,
+          "desglose": null
+        },
+        "comments": {
+          "valor": 0,
+          "desglose": null
+        },
+        "saved": {
+          "valor": 0,
+          "desglose": null
+        },
+        "shares": {
+          "valor": 0,
+          "desglose": null
+        },
+        "total_interactions": {
+          "valor": 6,
+          "desglose": null
+        },
+        "profile_visits": {
+          "valor": 0,
+          "desglose": null
+        },
+        "follows": {
+          "valor": 0,
+          "desglose": null
+        }
+      },
+      "errores": {}
+    },
+    {
+      "id": "18094668938234774",
+      "nombre": null,
+      "tipo": "REELS",
+      "formato": "VIDEO",
+      "fecha": "2026-11-28T21:22:36+0000",
+      "enlace": "https://www.instagram.com/reel/DgTNZEohLBU/",
+      "pie": "# Reel CRM MPAI · textos para publicar (Instagram y LinkedIn)\n\nVídeo: `reel-crm-",
+      "metricas": {
+        "views": {
+          "valor": 20,
+          "desglose": null
+        },
+        "reach": {
+          "valor": 14,
+          "desglose": null
+        },
+        "likes": {
+          "valor": 1,
+          "desglose": null
+        },
+        "comments": {
+          "valor": 0,
+          "desglose": null
+        },
+        "saved": {
+          "valor": 0,
+          "desglose": null
+        },
+        "shares": {
+          "valor": 0,
+          "desglose": null
+        },
+        "total_interactions": {
+          "valor": 2,
+          "desglose": null
+        },
+        "ig_reels_avg_watch_time": {
+          "valor": 10326,
+          "desglose": null
+        },
+        "reels_skip_rate": {
+          "valor": 71.4,
+          "desglose": null
+        }
+      },
+      "errores": {}
+    },
+    {
+      "id": "18104531777059777",
+      "nombre": "Carrusel 55 · Tres modelos nuevos en diez días",
+      "tipo": "FEED",
+      "formato": "CAROUSEL_ALBUM",
+      "fecha": "2026-11-28T21:16:38+0000",
+      "enlace": "https://www.instagram.com/p/DgTMw3XG9Bi/",
+      "pie": "En diez días han salido tres modelos nuevos: Claude Fable 5.2 (Anthropic, 9 de n",
+      "metricas": {
+        "views": {
+          "valor": 25,
+          "desglose": null
+        },
+        "reach": {
+          "valor": 11,
+          "desglose": null
+        },
+        "likes": {
+          "valor": 0,
+          "desglose": null
+        },
+        "comments": {
+          "valor": 0,
+          "desglose": null
+        },
+        "saved": {
+          "valor": 0,
+          "desglose": null
+        },
+        "shares": {
+          "valor": 0,
+          "desglose": null
+        },
+        "total_interactions": {
+          "valor": 0,
+          "desglose": null
+        },
+        "profile_visits": {
+          "valor": 0,
+          "desglose": null
+        },
+        "follows": {
+          "valor": 0,
+          "desglose": null
+        }
+      },
+      "errores": {}
+    },
+    {
+      "id": "18135356683755308",
+      "nombre": null,
+      "tipo": "REELS",
+      "formato": "VIDEO",
+      "fecha": "2026-11-26T22:25:05+0000",
+      "enlace": "https://www.instagram.com/reel/DgOK7bpBo6z/",
+      "pie": "¿Tus clientes, entre hojas y notas?\n\nEsto es lo que uso para llevar a cada clien",
+      "metricas": {
+        "views": {
+          "valor": 69,
+          "desglose": null
+        },
+        "reach": {
+          "valor": 56,
+          "desglose": null
+        },
+        "likes": {
+          "valor": 2,
+          "desglose": null
+        },
+        "comments": {
+          "valor": 0,
+          "desglose": null
+        },
+        "saved": {
+          "valor": 0,
+          "desglose": null
+        },
+        "shares": {
+          "valor": 0,
+          "desglose": null
+        },
+        "total_interactions": {
+          "valor": 4,
+          "desglose": null
+        },
+        "ig_reels_avg_watch_time": {
+          "valor": 4303,
+          "desglose": null
+        },
+        "reels_skip_rate": {
+          "valor": 92.9,
+          "desglose": null
+        }
+      },
+      "errores": {}
+    },
+    {
+      "id": "18078224135481653",
+      "nombre": null,
+      "tipo": "REELS",
+      "formato": "VIDEO",
+      "fecha": "2026-11-26T18:03:20+0000",
+      "enlace": "https://www.instagram.com/reel/DgNtAGhB7Ge/",
+      "pie": "En muchos clubes de fútbol base, las cuotas se cobran por WhatsApp y se apuntan ",
+      "metricas": {
+        "views": {
+          "valor": 32,
+          "desglose": null
+        },
+        "reach": {
+          "valor": 20,
+          "desglose": null
+        },
+        "likes": {
+          "valor": 1,
+          "desglose": null
+        },
+        "comments": {
+          "valor": 0,
+          "desglose": null
+        },
+        "saved": {
+          "valor": 0,
+          "desglose": null
+        },
+        "shares": {
+          "valor": 0,
+          "desglose": null
+        },
+        "total_interactions": {
+          "valor": 2,
+          "desglose": null
+        },
+        "ig_reels_avg_watch_time": {
+          "valor": 8240,
+          "desglose": null
+        },
+        "reels_skip_rate": {
+          "valor": 70,
+          "desglose": null
+        }
+      },
+      "errores": {}
+    },
+    {
+      "id": "17991277386119171",
+      "nombre": "Carrusel 53 · A ti no te lo han aplazado",
+      "tipo": "FEED",
+      "formato": "CAROUSEL_ALBUM",
+      "fecha": "2026-11-07T17:43:48+0000",
+      "enlace": "https://www.instagram.com/p/Dfcvu__CebO/",
+      "pie": "Llevo semanas leyendo que el Reglamento Europeo de IA «se ha retrasado». Convien",
+      "metricas": {
+        "views": {
+          "valor": 67,
+          "desglose": null
+        },
+        "reach": {
+          "valor": 25,
+          "desglose": null
+        },
+        "likes": {
+          "valor": 1,
+          "desglose": null
+        },
+        "comments": {
+          "valor": 0,
+          "desglose": null
+        },
+        "saved": {
+          "valor": 0,
+          "desglose": null
+        },
+        "shares": {
+          "valor": 0,
+          "desglose": null
+        },
+        "total_interactions": {
+          "valor": 3,
+          "desglose": null
+        },
+        "profile_visits": {
+          "valor": 0,
+          "desglose": null
+        },
+        "follows": {
+          "valor": 0,
+          "desglose": null
+        }
+      },
+      "errores": {}
+    },
+    {
+      "id": "18107119472571038",
+      "nombre": "Carrusel 52 · Tienes hasta el 2 de diciembre",
+      "tipo": "FEED",
+      "formato": "CAROUSEL_ALBUM",
+      "fecha": "2026-11-06T19:17:28+0000",
+      "enlace": "https://www.instagram.com/p/DfaVo5ulL6P/",
+      "pie": "El 2 de diciembre de 2026 se acaba un plazo del que casi nadie está hablando.\n\nE",
+      "metricas": {
+        "views": {
+          "valor": 47,
+          "desglose": null
+        },
+        "reach": {
+          "valor": 15,
+          "desglose": null
+        },
+        "likes": {
+          "valor": 1,
+          "desglose": null
+        },
+        "comments": {
+          "valor": 0,
+          "desglose": null
+        },
+        "saved": {
+          "valor": 0,
+          "desglose": null
+        },
+        "shares": {
+          "valor": 0,
+          "desglose": null
+        },
+        "total_interactions": {
+          "valor": 2,
+          "desglose": null
+        },
+        "profile_visits": {
+          "valor": 0,
+          "desglose": null
+        },
+        "follows": {
+          "valor": 0,
+          "desglose": null
+        }
+      },
+      "errores": {}
+    },
+    {
+      "id": "18146846941608553",
+      "nombre": "Carrusel 51 · Verifactu no es la factura electrónica",
+      "tipo": "FEED",
+      "formato": "CAROUSEL_ALBUM",
+      "fecha": "2026-11-05T19:53:36+0000",
+      "enlace": "https://www.instagram.com/p/DfX0-suFE05/",
+      "pie": "Verifactu y la factura electrónica obligatoria no son la misma cosa, y mezclarla",
+      "metricas": {
+        "views": {
+          "valor": 48,
+          "desglose": null
+        },
+        "reach": {
+          "valor": 15,
+          "desglose": null
+        },
+        "likes": {
+          "valor": 0,
+          "desglose": null
+        },
+        "comments": {
+          "valor": 0,
+          "desglose": null
+        },
+        "saved": {
+          "valor": 0,
+          "desglose": null
+        },
+        "shares": {
+          "valor": 0,
+          "desglose": null
+        },
+        "total_interactions": {
+          "valor": 0,
+          "desglose": null
+        },
+        "profile_visits": {
+          "valor": 0,
+          "desglose": null
+        },
+        "follows": {
+          "valor": 0,
+          "desglose": null
+        }
+      },
+      "errores": {}
+    },
+    {
+      "id": "18372355036245186",
+      "nombre": "Carrusel 50 · Un anuncio no es una norma",
+      "tipo": "FEED",
+      "formato": "CAROUSEL_ALBUM",
+      "fecha": "2026-11-04T19:42:36+0000",
+      "enlace": "https://www.instagram.com/p/DfVO7LQGM8y/",
+      "pie": "El 5 de octubre Hacienda comunicó que tiene intención de aplazar Verifactu hasta",
+      "metricas": {
+        "views": {
+          "valor": 68,
+          "desglose": null
+        },
+        "reach": {
+          "valor": 23,
+          "desglose": null
+        },
+        "likes": {
+          "valor": 4,
+          "desglose": null
+        },
+        "comments": {
+          "valor": 0,
+          "desglose": null
+        },
+        "saved": {
+          "valor": 0,
+          "desglose": null
+        },
+        "shares": {
+          "valor": 0,
+          "desglose": null
+        },
+        "total_interactions": {
+          "valor": 6,
+          "desglose": null
+        },
+        "profile_visits": {
+          "valor": 1,
+          "desglose": null
+        },
+        "follows": {
+          "valor": 0,
+          "desglose": null
+        }
+      },
+      "errores": {}
+    }
+  ],
+  "errores": {},
+  "perfil": {
+    "username": "mpai.technologies",
+    "followers_count": 60,
+    "follows_count": 142,
+    "media_count": 69
+  }
+}
