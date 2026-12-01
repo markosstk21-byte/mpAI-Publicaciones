@@ -1,0 +1,40 @@
+name: Estadísticas de Instagram
+
+# Cada lunes deja en estadisticas/ el informe de la semana (cuenta) y de las piezas de los
+# últimos 30 días. Solo lectura en la API de Instagram: no publica nada.
+on:
+  schedule:
+    - cron: "37 9 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: estadisticas-ig
+  cancel-in-progress: false
+
+jobs:
+  leer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Leer estadísticas
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: python3 estadisticas.py
+
+      - name: Guardar el informe
+        run: |
+          if [[ -n "$(git status --porcelain estadisticas/)" ]]; then
+            git config user.name "publicador"
+            git config user.email "publicador@users.noreply.github.com"
+            git add estadisticas/
+            git commit -m "Estadísticas de Instagram del $(date +%F)"
+            git pull --rebase --autostash
+            git push
+          fi
