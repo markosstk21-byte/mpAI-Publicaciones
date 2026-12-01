@@ -1,0 +1,30 @@
+name: Renovar token de Instagram
+
+# Cada lunes renueva IG_TOKEN (vale 60 días desde cada renovación) y lo guarda en el
+# secreto del repositorio. Si falla, GitHub manda un correo de flujo fallido: hay semanas
+# de margen para arreglarlo antes de que se pierda ninguna publicación.
+# Hora: antes del primer intento de publicación del día (12:07 UTC).
+on:
+  schedule:
+    - cron: "17 8 * * 1"
+  workflow_dispatch:
+
+# El token interno de Actions no puede escribir secretos: para eso está GH_PAT_SECRETOS.
+permissions:
+  contents: read
+
+concurrency:
+  group: renovar-token-ig
+  cancel-in-progress: false
+
+jobs:
+  renovar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Renovar y guardar
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          GH_TOKEN: ${{ secrets.GH_PAT_SECRETOS }}
+        run: python3 renovar-token-ig.py
