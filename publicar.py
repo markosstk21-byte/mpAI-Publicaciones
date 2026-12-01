@@ -19,6 +19,14 @@ Variables de entorno necesarias:
                     de la de hoy para mirar en calendario.json — sirve para
                     recuperar manualmente un día que no se publicó a su hora.
 
+Recuperación automática (sin FECHA_FORZAR): si un día no se publicó porque el cron
+de GitHub no llegó, la siguiente ejecución publica la pieza pendiente más antigua de
+los últimos DIAS_RECUPERACION días. Para no soltar una avalancha de atrasadas:
+    · una sola pieza por ejecución;
+    · al menos HORAS_ENTRE_PUBLICACIONES desde la última publicación;
+    · como mucho MAX_POR_DIA publicaciones por día (UTC).
+Las piezas pendientes más antiguas que la ventana no se tocan: se deciden a mano.
+
 La API no acepta archivos: se le pasa la URL pública de cada imagen y ella la descarga.
 """
 
@@ -43,6 +51,11 @@ ESPERA_BASE = 5             # segundos, se duplica en cada reintento
 PAUSA_ENTRE_IMAGENES = 2    # segundos entre subidas de imagen
 ESPERA_CONTENEDOR = 10      # segundos entre consultas del estado del contenedor
 MAX_ESPERA_CONTENEDOR = 300 # 5 minutos: el limite que recomienda Meta
+
+# Recuperación automática de días perdidos (ver docstring)
+DIAS_RECUPERACION = 3
+HORAS_ENTRE_PUBLICACIONES = 3
+MAX_POR_DIA = 2
 
 RAIZ = os.path.dirname(os.path.abspath(__file__))
 CALENDARIO = os.path.join(RAIZ, "calendario.json")
@@ -177,26 +190,88 @@ def publicar(token, user_id, creation_id):
     return r["id"]
 
 
+# ── Qué toca publicar ───────────────────────────────────────────────────────────
+def ya_publicada(pieza, registro):
+    """True si esa pieza (por su número de «dia») ya está en el registro con otra fecha.
+
+    Protege de duplicados cuando se recolocan claves en el calendario.
+    """
+    dia = pieza.get("dia")
+    return dia is not None and any(r.get("dia") == dia for r in registro.values())
+
+
+def elegir_fecha(calendario, registro, hoy, ahora):
+    """Devuelve (fecha, motivo). fecha es None si no toca publicar nada.
+
+    hoy: datetime.date (UTC). ahora: datetime.datetime sin zona, en UTC, igual que
+    los sellos «publicado» que guarda el registro.
+    """
+    desde = (hoy - datetime.timedelta(days=DIAS_RECUPERACION)).isoformat()
+    pendientes = [f for f in sorted(calendario)
+                  if desde <= f <= hoy.isoformat()
+                  and f not in registro
+                  and calendario[f]
+                  and not ya_publicada(calendario[f], registro)]
+    if not pendientes:
+        return None, "no hay piezas pendientes en la ventana de recuperación"
+
+    sellos = []
+    for r in registro.values():
+        try:
+            sellos.append(datetime.datetime.fromisoformat(r.get("publicado", "")))
+        except ValueError:
+            pass
+    if sellos:
+        ultima = max(sellos)
+        if ahora - ultima < datetime.timedelta(hours=HORAS_ENTRE_PUBLICACIONES):
+            return None, (f"hay pendientes ({', '.join(pendientes)}) pero la última "
+                          f"publicación fue a las {ultima.isoformat()} UTC; espero "
+                          f"{HORAS_ENTRE_PUBLICACIONES} h entre publicaciones")
+        hoy_iso = hoy.isoformat()
+        if sum(1 for t in sellos if t.date().isoformat() == hoy_iso) >= MAX_POR_DIA:
+            return None, (f"hay pendientes ({', '.join(pendientes)}) pero hoy ya van "
+                          f"{MAX_POR_DIA} publicaciones")
+
+    fecha = pendientes[0]
+    if fecha == hoy.isoformat():
+        return fecha, "la pieza de hoy"
+    return fecha, f"recuperación de un día perdido ({len(pendientes)} pendiente(s))"
+
+
 # ── Programa principal ──────────────────────────────────────────────────────────
 def main():
     modo_prueba = "--prueba" in sys.argv
     de_verdad = os.environ.get("PUBLICAR_DE_VERDAD") == "1" and not modo_prueba
 
-    hoy = os.environ.get("FECHA_FORZAR", "").strip() or datetime.date.today().isoformat()
-    log(f"Fecha: {hoy} · modo: {'PUBLICAR' if de_verdad else 'REVISIÓN (no publica)'}")
+    forzada = os.environ.get("FECHA_FORZAR", "").strip()
+    log(f"Hoy (UTC): {datetime.date.today().isoformat()} · fecha forzada: {forzada or 'no'}"
+        f" · modo: {'PUBLICAR' if de_verdad else 'REVISIÓN (no publica)'}")
 
     calendario = cargar_json(CALENDARIO, None)
     if calendario is None:
         error_y_salir("no encuentro calendario.json")
+    registro = cargar_json(REGISTRO, {})
+
+    if forzada:
+        hoy = forzada
+    else:
+        hoy, motivo = elegir_fecha(calendario, registro, datetime.date.today(),
+                                   datetime.datetime.now())
+        if hoy is None:
+            log(f"Nada que publicar: {motivo}.")
+            return
+        log(f"Toca {hoy}: {motivo}.")
 
     pieza = calendario.get(hoy)
     if not pieza:
-        log("Hoy no toca carrusel. Nada que hacer.")
+        log(f"El {hoy} no toca carrusel. Nada que hacer.")
         return
 
-    registro = cargar_json(REGISTRO, {})
     if hoy in registro:
-        log(f"Hoy ya se publicó (id {registro[hoy].get('id')}). No repito.")
+        log(f"El {hoy} ya se publicó (id {registro[hoy].get('id')}). No repito.")
+        return
+    if ya_publicada(pieza, registro):
+        log(f"La pieza {pieza.get('dia')} ya está publicada con otra fecha. No repito.")
         return
 
     # Validación previa: mejor parar aquí que a medias
