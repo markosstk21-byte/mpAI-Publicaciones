@@ -226,5 +226,65 @@
       "carrusel-dia-49/slide-08.png"
     ],
     "texto": "Digo que no a buena parte de lo que me piden, y creo que es lo más útil que puedo hacer por quien pregunta.\n\nDigo que no a:\n\n· «Algo con IA», sin un proceso concreto detrás.\n· Automatizar algo que nadie ha dibujado todavía.\n· Producto propio: eso es desarrollo de software, no automatización.\n· Un precio por debajo de lo que cuesta mantener aquello.\n\nDigo que sí a:\n\n· Un proceso concreto.\n· Con horas medibles.\n· Y alguien dentro de la empresa que quiera arreglarlo.\n\nLa tercera es la que más proyectos decide. Sin alguien dentro que lo quiera, el mejor flujo del mundo se abandona en dos meses.\n\nDecir que sí a todo es la vía rápida a tener la agenda llena y el cliente descontento, que es la combinación más cara que existe cuando trabajas solo.\n\nY decir que no rápido es lo más barato que puedo hacer por ti: te ahorra el presupuesto, la reunión y los tres meses de después.\n\nEl consultor que nunca te dice que no te está cobrando por estar de acuerdo.\n\n¿Te han dicho alguna vez que no necesitabas lo que ibas a comprar?\n\nMarco Pavón Cobo · MPAI Technologies\nAutomatización y agentes de IA para pymes y asesorías."
+  },
+  "2026-12-11": {
+    "dia": 61,
+    "tema": "Agentes que no se apagan",
+    "imagenes": [
+      "carrusel-dia-61/slide-01.png",
+      "carrusel-dia-61/slide-02.png",
+      "carrusel-dia-61/slide-03.png",
+      "carrusel-dia-61/slide-04.png",
+      "carrusel-dia-61/slide-05.png",
+      "carrusel-dia-61/slide-06.png",
+      "carrusel-dia-61/slide-07.png",
+      "carrusel-dia-61/slide-08.png"
+    ],
+    "texto": "Hasta ahora, un asistente de IA trabajaba mientras tú le escribías. Eso ha cambiado.\n\nEl 29 de septiembre OpenAI presentó los «dots»: agentes que siguen trabajando cuando cierras el chat. Cada uno tiene su propio ordenador en la nube y puede conectarse a más de 4.000 aplicaciones.\n\nUn agente, en lenguaje llano, es un programa de IA que no se limita a contestar: decide pasos y los ejecuta en tus herramientas.\n\nLo más útil del anuncio no es lo que hacen, sino cómo se controlan. Cada acción va a una de tres reglas:\n\n· Permitir: lo hace sin preguntar.\n· Pedir aprobación: espera tu visto bueno.\n· Bloquear: no lo hace nunca.\n\nY un aviso que da la propia OpenAI: pueden equivocarse, y el trabajo con consecuencias hay que revisarlo siempre.\n\nPara una asesoría o una pyme, la lección es sencilla: un agente que trabaja solo necesita reglas antes que tareas.\n\nEl miércoles publico la plantilla para decidir qué puede hacer el tuyo sin preguntarte. Si te interesa, sígueme para no perdértela.\n\nFuente: https://openai.com/index/introducing-dots/\n\nMarco Pavón Cobo · MPAI-Technologies\nAutomatización y agentes de IA para pymes y asesorías.\n\n#pymes #asesorias #inteligenciaartificial"
+  },
+  "2026-12-14": {
+    "dia": 62,
+    "tema": "Un agente con contraseña es un empleado más",
+    "imagenes": [
+      "carrusel-dia-62/slide-01.png",
+      "carrusel-dia-62/slide-02.png",
+      "carrusel-dia-62/slide-03.png",
+      "carrusel-dia-62/slide-04.png",
+      "carrusel-dia-62/slide-05.png",
+      "carrusel-dia-62/slide-06.png",
+      "carrusel-dia-62/slide-07.png",
+      "carrusel-dia-62/slide-08.png"
+    ],
+    "texto": "¿Con qué usuario entra tu agente de IA en el correo o en el CRM? Si la respuesta es «con el mío», hay un problema.\n\nLos grandes ya tratan a los agentes como a empleados. OpenAI da a sus agentes especialistas identidad, credenciales y accesos propios. Microsoft asigna a cada agente una identidad propia en Entra, su sistema de cuentas.\n\nEn una pyme no hace falta nada de eso para aplicar la idea. Un agente que entra en tu correo o en tu CRM necesita lo mismo que una persona nueva en la oficina:\n\n· Alta: una cuenta propia (nunca la tuya), solo los permisos que necesita y un responsable con nombre y apellidos.\n· Baja: el día que deja de usarse, se le quitan las claves.\n\nLo que no se hace:\n\n· Darle tu usuario y contraseña.\n· Compartir una misma clave entre varios agentes.\n· Dejarlo activo cuando ya nadie lo usa.\n\nSi nadie responde de un agente, respondes tú.\n\nSi ahora mismo tienes un agente o una automatización entrando con tu usuario, escríbeme por mensaje privado y vemos cómo separarlo.\n\nFuentes:\nhttps://openai.com/index/introducing-dots/\nhttps://learn.microsoft.com/es-es/entra/agent-id/what-is-microsoft-entra-agent-id\n\nMarco Pavón Cobo · MPAI-Technologies\nAutomatización y agentes de IA para pymes y asesorías.\n\n#pymes #asesorias #inteligenciaartificial"
+  },
+  "2026-12-16": {
+    "dia": 63,
+    "tema": "Qué puede hacer tu agente sin preguntarte",
+    "imagenes": [
+      "carrusel-dia-63/slide-01.png",
+      "carrusel-dia-63/slide-02.png",
+      "carrusel-dia-63/slide-03.png",
+      "carrusel-dia-63/slide-04.png",
+      "carrusel-dia-63/slide-05.png",
+      "carrusel-dia-63/slide-06.png",
+      "carrusel-dia-63/slide-07.png",
+      "carrusel-dia-63/slide-08.png"
+    ],
+    "texto": "Antes de encender un agente de IA, hay una hoja que conviene rellenar. Tiene tres columnas.\n\nPermitir: lo hace sin preguntar.\nLeer la agenda, clasificar los correos que entran, preparar un borrador.\n\nPedir aprobación: espera tu visto bueno.\nEnviar un presupuesto, cambiar una cita, escribir a un cliente por primera vez.\n\nBloquear: no lo hace nunca.\nPagar o devolver dinero, borrar datos, cambiar contraseñas o permisos.\n\nEs el mismo esquema que traen los agentes nuevos de OpenAI, y funciona igual con cualquier otro.\n\nLa regla para cuando dudes: si un error no se puede deshacer, va a aprobación o a bloqueo. Nunca a permitir.\n\nLo irreversible no se automatiza sin una persona delante.\n\nGuarda el carrusel y rellénalo con el primer agente que pruebes. Si quieres que lo repasemos con tu caso, escríbeme por mensaje privado.\n\nMarco Pavón Cobo · MPAI-Technologies\nAutomatización y agentes de IA para pymes y asesorías.\n\n#pymes #asesorias #inteligenciaartificial"
+  },
+  "2026-12-18": {
+    "dia": 64,
+    "tema": "Noviembre en cinco decisiones",
+    "imagenes": [
+      "carrusel-dia-64/slide-01.png",
+      "carrusel-dia-64/slide-02.png",
+      "carrusel-dia-64/slide-03.png",
+      "carrusel-dia-64/slide-04.png",
+      "carrusel-dia-64/slide-05.png",
+      "carrusel-dia-64/slide-06.png",
+      "carrusel-dia-64/slide-07.png",
+      "carrusel-dia-64/slide-08.png"
+    ],
+    "texto": "Noviembre trajo muchas novedades de IA. Las resumo en cinco decisiones que puede tomar cualquier pyme o asesoría, no en cinco titulares.\n\n1. Han salido tres modelos nuevos en diez días. No cambies el de un proceso que ya funciona sin probarlo antes con 20 casos tuyos.\n\n2. Ya hay agentes que trabajan solos. Antes de encender ninguno, define tres columnas de permisos: permitir, pedir aprobación y bloquear.\n\n3. Las grandes empresas ya llevan registros de sus agentes. Haz tu lista esta semana, en una hoja: quién lo puso, qué datos ve y qué hace sin preguntar.\n\n4. Los proveedores sacan paneles para medir el gasto en IA. Apunta tres números por automatización (coste por ejecución, ejecuciones al mes y horas ahorradas) y pon un límite de gasto en cada proveedor.\n\n5. Desde el 2 de diciembre, la obligación de marcar el contenido generado por IA (artículo 50.2 del Reglamento europeo de IA) se aplica también a las herramientas que ya estaban en el mercado. Pregunta por escrito a cada proveedor si lo marca y guarda la respuesta.\n\nNinguna exige comprar nada. Todas exigen una tarde.\n\nSi quieres repasarlas aplicadas a tu negocio, escríbeme por mensaje privado y buscamos un hueco para una consulta.\n\nFuente del punto 5: https://eur-lex.europa.eu/eli/reg/2026/1744/oj/spa\n\nMarco Pavón Cobo · MPAI-Technologies\nAutomatización y agentes de IA para pymes y asesorías.\n\n#pymes #asesorias #inteligenciaartificial"
   }
 }
