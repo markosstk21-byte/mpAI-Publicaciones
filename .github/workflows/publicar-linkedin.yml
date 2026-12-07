@@ -18,6 +18,11 @@ on:
         description: "Fecha a forzar (AAAA-MM-DD). Vacío = hoy."
         required: false
         default: ""
+      validar_token:
+        description: "Solo comprobar el token contra LinkedIn, sin publicar."
+        type: boolean
+        required: false
+        default: false
 
 concurrency:
   group: publicar-linkedin
@@ -28,7 +33,7 @@ permissions:
 
 jobs:
   publicar:
-    if: github.event.schedule != '13 8 * * 1'
+    if: github.event.schedule != '13 8 * * 1' && github.event.inputs.validar_token != 'true'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -72,3 +77,20 @@ jobs:
         env:
           LI_TOKEN_EXPIRA: ${{ vars.LI_TOKEN_EXPIRA }}
         run: python publicar-linkedin.py --comprobar-token
+
+  validar-token:
+    if: github.event.inputs.validar_token == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Preguntar a LinkedIn con el token guardado
+        env:
+          LI_TOKEN: ${{ secrets.LI_TOKEN }}
+          LI_PERSON_URN: ${{ secrets.LI_PERSON_URN }}
+          LI_TOKEN_EXPIRA: ${{ vars.LI_TOKEN_EXPIRA }}
+        run: python publicar-linkedin.py --validar-token

@@ -214,6 +214,30 @@ def avisar_si_caduca():
     return quedan
 
 
+def validar_token():
+    token = os.environ.get("LI_TOKEN", "").strip()
+    persona = os.environ.get("LI_PERSON_URN", "").strip()
+    if not token:
+        error_y_salir("falta el secreto LI_TOKEN")
+    avisar_si_caduca()
+    req = urllib.request.Request("https://api.linkedin.com/v2/userinfo", method="GET")
+    req.add_header("Authorization", f"Bearer {token}")
+    try:
+        with urllib.request.urlopen(req, timeout=TIEMPO_ESPERA) as r:
+            yo = json.loads(r.read().decode())
+    except urllib.error.HTTPError as e:
+        if e.code == 401:
+            error_y_salir("401: LinkedIn no acepta el token. Revisa que pegaste "
+                          "el nuevo en LI_TOKEN.")
+        error_y_salir(f"LinkedIn respondió {e.code} al validar el token.")
+    urn = f"urn:li:person:{yo.get('sub', '')}"
+    log(f"Token válido. LinkedIn dice que eres: {yo.get('name', '(sin nombre)')}")
+    if persona and persona != urn:
+        error_y_salir(f"el token es de {urn}, pero LI_PERSON_URN es otro. "
+                      "Actualiza LI_PERSON_URN.")
+    log("LI_PERSON_URN coincide con el dueño del token.")
+
+
 # ── Programa principal ──────────────────────────────────────────────────────────
 def main():
     # Modo aviso: no publica nada, solo falla si al token le queda poco. Falla a
@@ -228,6 +252,12 @@ def main():
                 f"quedan {quedan} días de token. Ejecuta linkedin-autorizar.py en "
                 "tu ordenador y actualiza los secretos LI_TOKEN y LI_TOKEN_EXPIRA.")
         log(f"Token con margen suficiente ({quedan} días).")
+        return
+
+    # Modo validación: pregunta a LinkedIn con el token guardado quién eres. No
+    # publica nada. Sirve para comprobar el token justo después de renovarlo.
+    if "--validar-token" in sys.argv:
+        validar_token()
         return
 
     modo_prueba = "--prueba" in sys.argv
