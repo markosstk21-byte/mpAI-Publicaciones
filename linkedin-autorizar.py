@@ -29,6 +29,7 @@ import json
 import os
 import secrets
 import socketserver
+import subprocess
 import sys
 import threading
 import urllib.parse
@@ -67,6 +68,17 @@ class Recogedor(http.server.BaseHTTPRequestHandler):
 
     def log_message(self, *args):
         pass  # sin ruido en la consola
+
+
+def copiar_al_portapapeles(texto):
+    """Copia el texto al portapapeles de Windows con clip. Devuelve si lo logró."""
+    if os.name != "nt":
+        return False
+    try:
+        subprocess.run(["clip"], input=texto.strip().encode("ascii"), check=True)
+        return True
+    except (OSError, UnicodeEncodeError, subprocess.CalledProcessError):
+        return False
 
 
 def main():
@@ -127,12 +139,34 @@ def main():
         yo = json.loads(r.read().decode())
     urn = f"urn:li:person:{yo['sub']}"
 
+    copiado = copiar_al_portapapeles(token)
+
+    # Además lo deja en un archivo y lo abre en el Bloc de notas: en la consola
+    # el token se parte en varias líneas y es fácil copiar solo un trozo.
+    archivo = os.path.abspath("LI_TOKEN.txt")
+    with open(archivo, "w", encoding="ascii") as f:
+        f.write(token.strip())
+    if os.name == "nt":
+        try:
+            subprocess.Popen(["notepad.exe", archivo])
+        except OSError:
+            pass
+
     print("\n" + "=" * 70)
     print("Autorizado. Mete estos tres valores en los secretos del repositorio:")
     print("=" * 70)
     print(f"LI_TOKEN          {token}")
     print(f"LI_PERSON_URN     {urn}")
     print(f"LI_TOKEN_EXPIRA   {caduca.isoformat()}")
+    print("=" * 70)
+    if copiado:
+        print("LI_TOKEN YA ESTÁ COPIADO en el portapapeles. No selecciones nada:")
+        print("en GitHub, edita el secreto LI_TOKEN y pega con Ctrl+V.")
+    else:
+        print("No he podido copiar el token al portapapeles: cópialo a mano, entero.")
+    print(f"El token también está en {archivo} (se abre en el Bloc de notas:")
+    print("Ctrl+A, Ctrl+C). BORRA ese archivo cuando lo hayas guardado en GitHub.")
+    print(f"Fecha para la variable LI_TOKEN_EXPIRA: {caduca.isoformat()}")
     print("=" * 70)
     print(f"Nombre en LinkedIn: {yo.get('name', '(no lo dice)')}")
     print(f"El token dura {segundos // 86400} días. Apunta la fecha: {caduca}.")
