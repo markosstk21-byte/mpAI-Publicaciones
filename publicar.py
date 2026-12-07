@@ -39,6 +39,8 @@ import urllib.request
 import urllib.parse
 import urllib.error
 
+from validar_pie import problemas_del_pie
+
 # ── Configuración ───────────────────────────────────────────────────────────────
 # La versión de la API se fija aquí a propósito: no se usa "la última" para que una
 # actualización de Meta no cambie el comportamiento sin avisar.
@@ -279,15 +281,12 @@ def main():
         error_y_salir("la pieza de hoy no tiene imágenes")
     if len(pieza["imagenes"]) > 10:
         error_y_salir("Instagram admite 10 imágenes como máximo por carrusel")
-    if not pieza.get("pie", "").strip():
-        error_y_salir("la pieza de hoy no tiene pie de publicación")
-    # Marcadores de texto sin terminar. Publicar uno de estos en el muro sería peor
-    # que no publicar nada: se detiene siempre, incluso en modo publicación.
-    MARCADORES = ("ACCIÓN DE CONVERSIÓN", "variante A o B", "[PENDIENTE", "[AQUÍ VA")
-    encontrados = [m for m in MARCADORES if m in pieza["pie"]]
-    if encontrados:
-        error_y_salir("el pie tiene texto sin terminar y no se publica: "
-                      + ", ".join(f'«{m}»' for m in encontrados))
+    # Pie vacío, a medias, demasiado largo, con más hashtags de los que admite Instagram
+    # o con pinta de documento de trabajo (validar_pie.py). Publicar algo así en el muro
+    # es peor que no publicar: se detiene siempre, también en modo publicación.
+    problemas = problemas_del_pie(pieza.get("pie", ""), "instagram")
+    if problemas:
+        error_y_salir("el pie no se publica: " + "; ".join(problemas))
 
     base = os.environ.get("BASE_URL", "").rstrip("/")
     urls = [f"{base}/{img}" for img in pieza["imagenes"]]
