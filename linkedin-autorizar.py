@@ -75,9 +75,9 @@ def copiar_al_portapapeles(texto):
     if os.name != "nt":
         return False
     try:
-        subprocess.run(["clip"], input=texto.encode("utf-16-le"), check=True)
+        subprocess.run(["clip"], input=texto.strip().encode("ascii"), check=True)
         return True
-    except (OSError, subprocess.CalledProcessError):
+    except (OSError, UnicodeEncodeError, subprocess.CalledProcessError):
         return False
 
 
