@@ -446,5 +446,148 @@
       "carrusel-dia-27/slide-09.png"
     ],
     "texto": "Seis cosas que compruebo de una herramienta antes de meterla en el negocio de alguien. Ninguna es una función bonita:\n\n1. ¿Te llevas tus datos al salir, y en qué formato?\n2. ¿Dónde se guardan y con quién se comparten?\n3. ¿Qué cuesta cuando la uses el doble, que es lo que pasa si funciona?\n4. ¿Avisa cuando se rompe, o te enteras tú?\n5. ¿Se conecta con lo que ya tienes, o hay que copiar a mano entre dos programas?\n6. ¿Quién está detrás y desde cuándo?\n\nTodas las herramientas enseñan lo que hacen. Casi ninguna enseña qué pasa el día que falla o el día que te vas.\n\nMándale estas preguntas a quien te la quiera vender: las respuestas valen más que la demostración. Si quieres una segunda opinión sobre una herramienta concreta, escríbeme por privado.\n\nMarco Pavón Cobo · MPAI-Technologies\nAutomatización y agentes de IA para pymes y asesorías.\n\n#pymes #asesorias #inteligenciaartificial"
+  },
+  "2027-01-20": {
+    "dia": 5,
+    "tema": "Vuestro chatbot no falló por el modelo",
+    "imagenes": [
+      "carrusel-dia-05/slide-01.png",
+      "carrusel-dia-05/slide-02.png",
+      "carrusel-dia-05/slide-03.png",
+      "carrusel-dia-05/slide-04.png",
+      "carrusel-dia-05/slide-05.png",
+      "carrusel-dia-05/slide-06.png",
+      "carrusel-dia-05/slide-07.png",
+      "carrusel-dia-05/slide-08.png",
+      "carrusel-dia-05/slide-09.png"
+    ],
+    "texto": "Los pilotos de IA rara vez se caen por el modelo. Se caen por lo que nadie configuró:\n\n· qué pasa cuando el sistema no está seguro,\n· dónde queda registrado lo que decidió,\n· cuántos intentos puede hacer antes de parar.\n\nEso marca la diferencia entre una demo que impresiona en una reunión y algo que aguanta un lunes por la mañana.\n\nCambiar de modelo no arregla ninguna de las tres cosas. Configurarlas, sí.\n\n¿Probasteis algo en vuestra empresa que salió mal? Cuéntame por mensaje privado qué pasó y te digo por dónde se rompió.\n\nMarco Pavón Cobo · MPAI-Technologies\nAutomatización y agentes de IA para pymes y asesorías.\n\n#pymes #asesorias #inteligenciaartificial"
+  },
+  "2027-01-22": {
+    "dia": 21,
+    "tema": "Por qué empiezo por lo aburrido",
+    "imagenes": [
+      "carrusel-dia-21/slide-01.png",
+      "carrusel-dia-21/slide-02.png",
+      "carrusel-dia-21/slide-03.png",
+      "carrusel-dia-21/slide-04.png",
+      "carrusel-dia-21/slide-05.png",
+      "carrusel-dia-21/slide-06.png",
+      "carrusel-dia-21/slide-07.png",
+      "carrusel-dia-21/slide-08.png",
+      "carrusel-dia-21/slide-09.png"
+    ],
+    "texto": "Empiezo siempre por lo más aburrido. No es humildad: es que funciona y cuesta mucho menos.\n\nLos cinco escalones, de abajo arriba:\n\n1. Sin IA: mover, copiar, avisar, clasificar por reglas.\n2. Leer y clasificar: sacar los campos de una factura, ordenar correos por su asunto real.\n3. Responder sobre tus documentos: buscar el fragmento que vale y dárselo al modelo.\n4. Actuar: escribir en el CRM o cerrar una cita. Aquí empiezan los permisos y los límites.\n5. Repartir el trabajo entre varios agentes. Muy pocas pymes necesitan llegar aquí.\n\nNo se sube de escalón hasta que el de abajo aguanta. Si falla uno, se nota. Si fallan cinco a la vez, no sabes cuál.\n\nLa mayoría de lo que necesita una pyme o una asesoría vive en el uno y el dos. Ahí está el ahorro, y ahí no hay espectáculo que vender.\n\nSi quieres saber en qué escalón está tu proceso, escríbeme por privado.\n\nMarco Pavón Cobo · MPAI-Technologies\nAutomatización y agentes de IA para pymes y asesorías.\n\n#pymes #asesorias #inteligenciaartificial"
+  },
+  "2027-01-25": {
+    "dia": 22,
+    "tema": "Lo que puedes automatizar sin gastar un euro",
+    "imagenes": [
+      "carrusel-dia-22/slide-01.png",
+      "carrusel-dia-22/slide-02.png",
+      "carrusel-dia-22/slide-03.png",
+      "carrusel-dia-22/slide-04.png",
+      "carrusel-dia-22/slide-05.png",
+      "carrusel-dia-22/slide-06.png",
+      "carrusel-dia-22/slide-07.png",
+      "carrusel-dia-22/slide-08.png",
+      "carrusel-dia-22/slide-09.png"
+    ],
+    "texto": "Tres cosas que puedes automatizar esta semana sin pagarle a nadie:\n\n1. Reglas y filtros en tu gestor de correo.\n2. Respuestas guardadas para lo que escribes cada semana.\n3. Plantillas de documento con campos.\n\nParece contradictorio que lo diga alguien que vive de automatizar. No lo es: si esto te vale, no necesitabas contratarme. Y si se te queda corto, ya sabes por dónde seguir.\n\nLo que viene después, cuando las reglas no bastan, merece una conversación. Si llegas ahí, escríbeme por mensaje privado.\n\nMarco Pavón Cobo · MPAI-Technologies\nAutomatización y agentes de IA para pymes y asesorías.\n\n#pymes #asesorias #inteligenciaartificial"
+  },
+  "2027-01-27": {
+    "dia": 3,
+    "tema": "Una hora al día en el correo",
+    "imagenes": [
+      "carrusel-dia-03/slide-01.png",
+      "carrusel-dia-03/slide-02.png",
+      "carrusel-dia-03/slide-03.png",
+      "carrusel-dia-03/slide-04.png",
+      "carrusel-dia-03/slide-05.png",
+      "carrusel-dia-03/slide-06.png",
+      "carrusel-dia-03/slide-07.png",
+      "carrusel-dia-03/slide-08.png",
+      "carrusel-dia-03/slide-09.png"
+    ],
+    "texto": "La parte cara del problema del correo casi siempre se resuelve sin IA.\n\nMira tu bandeja de esta mañana. Buena parte son el mismo correo: mismo remitente, mismo asunto, mismo adjunto. Eso no es una decisión, es una regla. Y las reglas ya vienen en tu gestor de correo, sin pagar nada.\n\nLo difícil es lo que queda: el correo raro, el que hay que leer entero para saber a quién va. Ahí sí entra un modelo de IA, y solo ahí.\n\nPrimero lo aburrido, después lo caro. Al revés es como se gasta dinero en resolver algo que se arreglaba con un filtro.\n\nMándaselo a quien en tu oficina reparte el correo cada mañana. Y si queréis ver qué parte se puede quitar de en medio, escríbeme por privado.\n\nMarco Pavón Cobo · MPAI-Technologies\nAutomatización y agentes de IA para pymes y asesorías.\n\n#pymes #asesorias #inteligenciaartificial"
+  },
+  "2027-01-29": {
+    "dia": 30,
+    "tema": "Qué te llevas de un diagnóstico",
+    "imagenes": [
+      "carrusel-dia-30/slide-01.png",
+      "carrusel-dia-30/slide-02.png",
+      "carrusel-dia-30/slide-03.png",
+      "carrusel-dia-30/slide-04.png",
+      "carrusel-dia-30/slide-05.png",
+      "carrusel-dia-30/slide-06.png",
+      "carrusel-dia-30/slide-07.png",
+      "carrusel-dia-30/slide-08.png",
+      "carrusel-dia-30/slide-09.png"
+    ],
+    "texto": "Antes de automatizar nada, alguien tiene que mirar cómo trabajas. De un diagnóstico sales con seis cosas:\n\n· El mapa de tu proceso tal y como es hoy, no como crees que es.\n· Dónde se van las horas, con tus números.\n· Qué se puede automatizar ya, sin tocar lo que funciona.\n· Qué no merece la pena, con el motivo.\n· Una estimación de coste antes de comprometer nada.\n· El orden: qué va primero y qué puede esperar un año.\n\nY lo importante: vale por sí solo. Aunque después no trabajes conmigo, el mapa y las cuentas te los quedas tú, y puedes llevártelos a quien quieras.\n\nSi quieres ver cómo sería el de tu asesoría o tu empresa, escríbeme por mensaje privado y buscamos un hueco para una consulta.\n\nMarco Pavón Cobo · MPAI-Technologies\nAutomatización y agentes de IA para pymes y asesorías.\n\n#pymes #asesorias #inteligenciaartificial"
+  },
+  "2027-02-01": {
+    "dia": 54,
+    "tema": "La IA que nadie ha declarado",
+    "imagenes": [
+      "carrusel-dia-54/slide-01.png",
+      "carrusel-dia-54/slide-02.png",
+      "carrusel-dia-54/slide-03.png",
+      "carrusel-dia-54/slide-04.png",
+      "carrusel-dia-54/slide-05.png",
+      "carrusel-dia-54/slide-06.png",
+      "carrusel-dia-54/slide-07.png",
+      "carrusel-dia-54/slide-08.png"
+    ],
+    "texto": "Todo el mundo pregunta cómo cumplir el Reglamento europeo de IA. Casi nadie puede contestar la pregunta anterior: ¿qué IA usa tu empresa ahora mismo?\n\nEn la lista oficial suele salir el chatbot de la web y poco más. Fuera de la lista están el ChatGPT personal del comercial, el resumen automático que trae el CRM, el corrector del correo y la herramienta que usa tu gestoría con tus datos.\n\nNo puedes controlar lo que no sabes que está ahí.\n\nEl inventario es una hoja de cálculo con cuatro columnas: quién la contrató, qué datos ve, qué decide sola y quién revisa lo que decide.\n\nMientras lo haces, busca tres cosas:\n\n· dos herramientas que hacen lo mismo,\n· una que ya no usa nadie y se sigue pagando,\n· y alguna con acceso a datos de clientes que nadie aprobó.\n\nNo depende de ninguna fecha y no hay que contratar nada. Si quieres que la rellenemos juntos con tu caso, escríbeme por privado.\n\nMarco Pavón Cobo · MPAI-Technologies\nAutomatización y agentes de IA para pymes y asesorías.\n\n#pymes #asesorias #inteligenciaartificial"
+  },
+  "2027-02-03": {
+    "dia": 31,
+    "tema": "Si no lo puedes comprobar, no es un dato",
+    "imagenes": [
+      "carrusel-dia-31/slide-01.png",
+      "carrusel-dia-31/slide-02.png",
+      "carrusel-dia-31/slide-03.png",
+      "carrusel-dia-31/slide-04.png",
+      "carrusel-dia-31/slide-05.png",
+      "carrusel-dia-31/slide-06.png",
+      "carrusel-dia-31/slide-07.png",
+      "carrusel-dia-31/slide-08.png",
+      "carrusel-dia-31/slide-09.png"
+    ],
+    "texto": "Hace poco revisé mi propia documentación contra lo que había de verdad en el disco. Cinco cosas que daba por hechas no existían.\n\nUna carpeta que un documento situaba donde no estaba. Tres tareas automáticas descritas como «activas» sin que ninguna estuviera creada. Y la peor: escribí un aviso de errores que ya existía, por no mirar antes.\n\nNo lo cuento como anécdota. Lo cuento porque es lo mismo que me encuentro en las empresas: lo que uno cree que hace su sistema y lo que hace de verdad no coinciden, y nadie lo comprueba hasta que falla.\n\nPor eso un diagnóstico no es una reunión de ideas. Es abrir las cosas y mirar.\n\nY por eso, cuando no puedo comprobar algo, digo que no lo sé.\n\n¿Cuándo comprobaste por última vez que un proceso tuyo hace lo que crees que hace? Si quieres que lo miremos juntos, escríbeme por privado.\n\nMarco Pavón Cobo · MPAI-Technologies\nAutomatización y agentes de IA para pymes y asesorías.\n\n#pymes #asesorias #inteligenciaartificial"
+  },
+  "2027-02-05": {
+    "dia": 32,
+    "tema": "El error que te dice lo que no es",
+    "imagenes": [
+      "carrusel-dia-32/slide-01.png",
+      "carrusel-dia-32/slide-02.png",
+      "carrusel-dia-32/slide-03.png",
+      "carrusel-dia-32/slide-04.png",
+      "carrusel-dia-32/slide-05.png",
+      "carrusel-dia-32/slide-06.png",
+      "carrusel-dia-32/slide-07.png",
+      "carrusel-dia-32/slide-08.png",
+      "carrusel-dia-32/slide-09.png"
+    ],
+    "texto": "Un sistema me respondió que un dato no existía. Existía: un minuto antes lo había devuelto sin problema.\n\nLo que había pasado era otra cosa. Le había preguntado demasiadas veces seguidas y me había cortado el acceso. Pero en vez de decir «frena, estás preguntando mucho», respondió «esto no existe».\n\nSon dos averías distintas con la misma cara, y llevan a sitios opuestos. «No existe» te manda a revisar tus datos durante una hora. «Demasiadas peticiones» te manda a esperar unos minutos.\n\nLa comprobación que lo resuelve dura treinta segundos: pregunta por algo que seguro existe. Si eso también falla, el problema no es tu dato.\n\nY lo que no funciona es reintentar más rápido: los reintentos seguidos caen dentro del mismo bloqueo.\n\nEsto le pasa a tu empresa cada vez que uno de tus programas habla con otro por internet. El mensaje de error no siempre dice la verdad.\n\nSi tienes una integración que falla de vez en cuando y nadie sabe por qué, cuéntamelo por mensaje privado.\n\nMarco Pavón Cobo · MPAI-Technologies\nAutomatización y agentes de IA para pymes y asesorías.\n\n#pymes #asesorias #inteligenciaartificial"
+  },
+  "2027-02-08": {
+    "dia": 34,
+    "tema": "Estaba hecho. No estaba puesto.",
+    "imagenes": [
+      "carrusel-dia-34/slide-01.png",
+      "carrusel-dia-34/slide-02.png",
+      "carrusel-dia-34/slide-03.png",
+      "carrusel-dia-34/slide-04.png",
+      "carrusel-dia-34/slide-05.png",
+      "carrusel-dia-34/slide-06.png",
+      "carrusel-dia-34/slide-07.png",
+      "carrusel-dia-34/slide-08.png",
+      "carrusel-dia-34/slide-09.png"
+    ],
+    "texto": "Hace poco encontré trabajo mío terminado que nunca llegó a funcionar. Estaba hecho y guardado, pero no estaba copiado en el sitio donde se usa.\n\nLa consecuencia: cinco fechas en las que no habría pasado nada. Y no lo habría sabido hasta que llegara la primera.\n\nLo peor no es el olvido. Es que no fallaba nada. Ni un error, ni una alarma, ni un correo de aviso. El sistema hacía exactamente lo que le habían dicho: nada.\n\nTerminar no es entregar. El trabajo cuenta cuando está donde tiene que estar.\n\nY se detecta mirando el final, no el medio: no basta con comprobar que el archivo existe, hay que comprobar que llega a quien lo usa.\n\nLo mismo pasa en cualquier empresa. El informe que se genera cada mes y nadie abre. La copia de seguridad que corre cada noche y nunca se ha restaurado. Hecho no es funcionando.\n\n¿Cuándo restauraste tu copia de seguridad por última vez? Si la respuesta es «nunca», todavía no sabes si tienes copia. Si quieres revisarlo, escríbeme por privado.\n\nMarco Pavón Cobo · MPAI-Technologies\nAutomatización y agentes de IA para pymes y asesorías.\n\n#pymes #asesorias #inteligenciaartificial"
   }
 }
