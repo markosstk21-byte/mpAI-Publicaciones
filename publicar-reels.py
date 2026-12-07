@@ -34,6 +34,8 @@ import urllib.request
 import urllib.parse
 import urllib.error
 
+from validar_pie import problemas_del_pie
+
 API_HOST = os.environ.get("IG_API_HOST", "https://graph.instagram.com")
 API_VERSION = os.environ.get("IG_API_VERSION", "v23.0")
 
@@ -180,13 +182,10 @@ def main():
 
     if not pieza.get("video"):
         error_y_salir("la pieza de hoy no tiene vídeo")
-    if not pieza.get("pie", "").strip():
-        error_y_salir("la pieza de hoy no tiene pie de publicación")
-    MARCADORES = ("ACCIÓN DE CONVERSIÓN", "variante A o B", "[PENDIENTE", "[AQUÍ VA")
-    encontrados = [m for m in MARCADORES if m in pieza["pie"]]
-    if encontrados:
-        error_y_salir("el pie tiene texto sin terminar y no se publica: "
-                      + ", ".join(f'«{m}»' for m in encontrados))
+    # Mismo filtro que en publicar.py (validar_pie.py).
+    problemas = problemas_del_pie(pieza.get("pie", ""), "instagram")
+    if problemas:
+        error_y_salir("el pie no se publica: " + "; ".join(problemas))
 
     base = os.environ.get("BASE_URL", "").rstrip("/")
     url_video = f"{base}/{pieza['video']}"

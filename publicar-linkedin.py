@@ -35,6 +35,8 @@ import time
 import urllib.error
 import urllib.request
 
+from validar_pie import problemas_del_pie
+
 # ── Configuración ───────────────────────────────────────────────────────────────
 # Rutas de la API de miembro (las que cubre el permiso w_member_social).
 API_REGISTRO = "https://api.linkedin.com/v2/assets?action=registerUpload"
@@ -50,9 +52,6 @@ RAIZ = os.path.dirname(os.path.abspath(__file__))
 CALENDARIO = os.path.join(RAIZ, "calendario-linkedin.json")
 REGISTRO = os.path.join(RAIZ, "registro-linkedin.json")
 
-# Mismos marcadores que en publicar.py. Publicar un texto a medias en el muro
-# es peor que no publicar: se detiene siempre, también en modo publicación.
-MARCADORES = ("ACCIÓN DE CONVERSIÓN", "variante A o B", "[PENDIENTE", "[AQUÍ VA")
 
 
 # ── Utilidades ──────────────────────────────────────────────────────────────────
@@ -256,12 +255,11 @@ def main():
     if not pieza.get("imagenes"):
         error_y_salir("la pieza de hoy no tiene imágenes")
     texto = pieza.get("texto", "")
-    if not texto.strip():
-        error_y_salir("la pieza de hoy no tiene texto")
-    encontrados = [m for m in MARCADORES if m in texto]
-    if encontrados:
-        error_y_salir("el texto tiene partes sin terminar y no se publica: "
-                      + ", ".join(f'«{m}»' for m in encontrados))
+    # Mismo filtro que en Instagram, con los límites de LinkedIn (validar_pie.py).
+    # Publicar un texto a medias en el muro es peor que no publicar: se detiene siempre.
+    problemas = problemas_del_pie(texto, "linkedin")
+    if problemas:
+        error_y_salir("el texto no se publica: " + "; ".join(problemas))
 
     base = os.environ.get("BASE_URL", "").rstrip("/")
     urls = [f"{base}/{img}" for img in pieza["imagenes"]]

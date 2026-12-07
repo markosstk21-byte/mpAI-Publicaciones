@@ -1,0 +1,30 @@
+name: Comprobar calendarios
+
+# Revisa los pies de las piezas pendientes cada vez que cambia un calendario o el
+# propio filtro. No publica nada: si algo falla, la ejecución sale en rojo y GitHub
+# avisa por correo, con días de margen antes de la fecha de publicación.
+on:
+  push:
+    paths:
+      - "calendario.json"
+      - "calendario-reels.json"
+      - "calendario-linkedin.json"
+      - "validar_pie.py"
+      - "comprobar-calendarios.py"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  comprobar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Revisar pies pendientes
+        run: python comprobar-calendarios.py
