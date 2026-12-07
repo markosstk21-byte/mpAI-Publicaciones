@@ -1,0 +1,536 @@
+{
+  "generado": "2026-12-07T23:13:50+00:00",
+  "dias_cuenta": 7,
+  "dias_piezas": 30,
+  "cuenta": {
+    "reach": {
+      "valor": 21,
+      "desglose": null
+    },
+    "views": {
+      "valor": 181,
+      "desglose": null
+    },
+    "accounts_engaged": {
+      "valor": 4,
+      "desglose": null
+    },
+    "total_interactions": {
+      "valor": 20,
+      "desglose": null
+    },
+    "likes": {
+      "valor": 10,
+      "desglose": null
+    },
+    "comments": {
+      "valor": 0,
+      "desglose": null
+    },
+    "saves": {
+      "valor": 0,
+      "desglose": null
+    },
+    "shares": {
+      "valor": 1,
+      "desglose": null
+    },
+    "replies": {
+      "valor": 0,
+      "desglose": null
+    },
+    "profile_links_taps": {
+      "valor": 0,
+      "desglose": null
+    }
+  },
+  "piezas": [
+    {
+      "id": "18120187976043941",
+      "nombre": "Carrusel 60 · ¿Cuánto te rinde lo que gastas en IA?",
+      "tipo": "FEED",
+      "formato": "CAROUSEL_ALBUM",
+      "fecha": "2026-12-04T20:42:44+0000",
+      "enlace": "https://www.instagram.com/p/DgilncKlE1h/",
+      "pie": "Microsoft ha presentado en Ignite un panel para saber dónde está dando valor lo ",
+      "metricas": {
+        "views": {
+          "valor": 38,
+          "desglose": null
+        },
+        "reach": {
+          "valor": 11,
+          "desglose": null
+        },
+        "likes": {
+          "valor": 2,
+          "desglose": null
+        },
+        "comments": {
+          "valor": 0,
+          "desglose": null
+        },
+        "saved": {
+          "valor": 0,
+          "desglose": null
+        },
+        "shares": {
+          "valor": 0,
+          "desglose": null
+        },
+        "total_interactions": {
+          "valor": 4,
+          "desglose": null
+        },
+        "profile_visits": {
+          "valor": 0,
+          "desglose": null
+        },
+        "follows": {
+          "valor": 0,
+          "desglose": null
+        }
+      },
+      "errores": {}
+    },
+    {
+      "id": "18082929842472224",
+      "nombre": "Carrusel 59 · 50 millones de agentes registrados",
+      "tipo": "FEED",
+      "formato": "CAROUSEL_ALBUM",
+      "fecha": "2026-12-03T14:59:46+0000",
+      "enlace": "https://www.instagram.com/p/DgfZm_9mwig/",
+      "pie": "Más de 50 millones de agentes registrados en Microsoft Agent 365 desde su lanzam",
+      "metricas": {
+        "views": {
+          "valor": 23,
+          "desglose": null
+        },
+        "reach": {
+          "valor": 12,
+          "desglose": null
+        },
+        "likes": {
+          "valor": 2,
+          "desglose": null
+        },
+        "comments": {
+          "valor": 0,
+          "desglose": null
+        },
+        "saved": {
+          "valor": 0,
+          "desglose": null
+        },
+        "shares": {
+          "valor": 0,
+          "desglose": null
+        },
+        "total_interactions": {
+          "valor": 4,
+          "desglose": null
+        },
+        "profile_visits": {
+          "valor": 0,
+          "desglose": null
+        },
+        "follows": {
+          "valor": 0,
+          "desglose": null
+        }
+      },
+      "errores": {}
+    },
+    {
+      "id": "18348779752259332",
+      "nombre": "Carrusel 58 · Hoy se acaba el margen",
+      "tipo": "FEED",
+      "formato": "CAROUSEL_ALBUM",
+      "fecha": "2026-12-02T10:44:14+0000",
+      "enlace": "https://www.instagram.com/p/DgcXkjem2ki/",
+      "pie": "Hoy, 2 de diciembre de 2026, se acaba un margen del Reglamento Europeo de IA.\n\nE",
+      "metricas": {
+        "views": {
+          "valor": 33,
+          "desglose": null
+        },
+        "reach": {
+          "valor": 15,
+          "desglose": null
+        },
+        "likes": {
+          "valor": 3,
+          "desglose": null
+        },
+        "comments": {
+          "valor": 0,
+          "desglose": null
+        },
+        "saved": {
+          "valor": 0,
+          "desglose": null
+        },
+        "shares": {
+          "valor": 0,
+          "desglose": null
+        },
+        "total_interactions": {
+          "valor": 5,
+          "desglose": null
+        },
+        "profile_visits": {
+          "valor": 0,
+          "desglose": null
+        },
+        "follows": {
+          "valor": 0,
+          "desglose": null
+        }
+      },
+      "errores": {}
+    },
+    {
+      "id": "18012257252785613",
+      "nombre": "Carrusel 57 · La ley española de IA ha caducado",
+      "tipo": "FEED",
+      "formato": "CAROUSEL_ALBUM",
+      "fecha": "2026-12-01T04:47:43+0000",
+      "enlace": "https://www.instagram.com/p/DgZJ-fXkVCe/",
+      "pie": "La ley española de inteligencia artificial ha caducado antes de aprobarse.\n\nEl P",
+      "metricas": {
+        "views": {
+          "valor": 42,
+          "desglose": null
+        },
+        "reach": {
+          "valor": 12,
+          "desglose": null
+        },
+        "likes": {
+          "valor": 1,
+          "desglose": null
+        },
+        "comments": {
+          "valor": 0,
+          "desglose": null
+        },
+        "saved": {
+          "valor": 0,
+          "desglose": null
+        },
+        "shares": {
+          "valor": 0,
+          "desglose": null
+        },
+        "total_interactions": {
+          "valor": 2,
+          "desglose": null
+        },
+        "profile_visits": {
+          "valor": 0,
+          "desglose": null
+        },
+        "follows": {
+          "valor": 0,
+          "desglose": null
+        }
+      },
+      "errores": {}
+    },
+    {
+      "id": "17917420524480734",
+      "nombre": "Carrusel 56 · Ni el fabricante te recomienda su modelo más caro",
+      "tipo": "FEED",
+      "formato": "CAROUSEL_ALBUM",
+      "fecha": "2026-11-30T23:57:09+0000",
+      "enlace": "https://www.instagram.com/p/DgYoveNFW9F/",
+      "pie": "Dato curioso de los lanzamientos de noviembre: los propios fabricantes no te rec",
+      "metricas": {
+        "views": {
+          "valor": 33,
+          "desglose": null
+        },
+        "reach": {
+          "valor": 14,
+          "desglose": null
+        },
+        "likes": {
+          "valor": 2,
+          "desglose": null
+        },
+        "comments": {
+          "valor": 0,
+          "desglose": null
+        },
+        "saved": {
+          "valor": 0,
+          "desglose": null
+        },
+        "shares": {
+          "valor": 0,
+          "desglose": null
+        },
+        "total_interactions": {
+          "valor": 4,
+          "desglose": null
+        },
+        "profile_visits": {
+          "valor": 0,
+          "desglose": null
+        },
+        "follows": {
+          "valor": 0,
+          "desglose": null
+        }
+      },
+      "errores": {}
+    },
+    {
+      "id": "18095099543237524",
+      "nombre": "Carrusel 54 · La IA que nadie ha declarado",
+      "tipo": "FEED",
+      "formato": "CAROUSEL_ALBUM",
+      "fecha": "2026-11-29T16:51:51+0000",
+      "enlace": "https://www.instagram.com/p/DgVTRoBG2xe/",
+      "pie": "Todo el mundo pregunta cómo cumplir el Reglamento de IA. Casi nadie puede contes",
+      "metricas": {
+        "views": {
+          "valor": 50,
+          "desglose": null
+        },
+        "reach": {
+          "valor": 17,
+          "desglose": null
+        },
+        "likes": {
+          "valor": 3,
+          "desglose": null
+        },
+        "comments": {
+          "valor": 0,
+          "desglose": null
+        },
+        "saved": {
+          "valor": 0,
+          "desglose": null
+        },
+        "shares": {
+          "valor": 0,
+          "desglose": null
+        },
+        "total_interactions": {
+          "valor": 6,
+          "desglose": null
+        },
+        "profile_visits": {
+          "valor": 0,
+          "desglose": null
+        },
+        "follows": {
+          "valor": 0,
+          "desglose": null
+        }
+      },
+      "errores": {}
+    },
+    {
+      "id": "18094668938234774",
+      "nombre": null,
+      "tipo": "REELS",
+      "formato": "VIDEO",
+      "fecha": "2026-11-28T21:22:36+0000",
+      "enlace": "https://www.instagram.com/reel/DgTNZEohLBU/",
+      "pie": "Esto es lo que uso para llevar a cada cliente de MPAI, desde la primera llamada ",
+      "metricas": {
+        "views": {
+          "valor": 21,
+          "desglose": null
+        },
+        "reach": {
+          "valor": 14,
+          "desglose": null
+        },
+        "likes": {
+          "valor": 1,
+          "desglose": null
+        },
+        "comments": {
+          "valor": 0,
+          "desglose": null
+        },
+        "saved": {
+          "valor": 0,
+          "desglose": null
+        },
+        "shares": {
+          "valor": 0,
+          "desglose": null
+        },
+        "total_interactions": {
+          "valor": 2,
+          "desglose": null
+        },
+        "ig_reels_avg_watch_time": {
+          "valor": 12581,
+          "desglose": null
+        },
+        "reels_skip_rate": {
+          "valor": 66.7,
+          "desglose": null
+        }
+      },
+      "errores": {}
+    },
+    {
+      "id": "18104531777059777",
+      "nombre": "Carrusel 55 · Tres modelos nuevos en diez días",
+      "tipo": "FEED",
+      "formato": "CAROUSEL_ALBUM",
+      "fecha": "2026-11-28T21:16:38+0000",
+      "enlace": "https://www.instagram.com/p/DgTMw3XG9Bi/",
+      "pie": "En diez días han salido tres modelos nuevos: Claude Fable 5.2 (Anthropic, 9 de n",
+      "metricas": {
+        "views": {
+          "valor": 32,
+          "desglose": null
+        },
+        "reach": {
+          "valor": 13,
+          "desglose": null
+        },
+        "likes": {
+          "valor": 1,
+          "desglose": null
+        },
+        "comments": {
+          "valor": 0,
+          "desglose": null
+        },
+        "saved": {
+          "valor": 0,
+          "desglose": null
+        },
+        "shares": {
+          "valor": 0,
+          "desglose": null
+        },
+        "total_interactions": {
+          "valor": 2,
+          "desglose": null
+        },
+        "profile_visits": {
+          "valor": 0,
+          "desglose": null
+        },
+        "follows": {
+          "valor": 0,
+          "desglose": null
+        }
+      },
+      "errores": {}
+    },
+    {
+      "id": "18135356683755308",
+      "nombre": null,
+      "tipo": "REELS",
+      "formato": "VIDEO",
+      "fecha": "2026-11-26T22:25:05+0000",
+      "enlace": "https://www.instagram.com/reel/DgOK7bpBo6z/",
+      "pie": "¿Tus clientes, entre hojas y notas?\n\nEsto es lo que uso para llevar a cada clien",
+      "metricas": {
+        "views": {
+          "valor": 76,
+          "desglose": null
+        },
+        "reach": {
+          "valor": 61,
+          "desglose": null
+        },
+        "likes": {
+          "valor": 2,
+          "desglose": null
+        },
+        "comments": {
+          "valor": 0,
+          "desglose": null
+        },
+        "saved": {
+          "valor": 0,
+          "desglose": null
+        },
+        "shares": {
+          "valor": 1,
+          "desglose": null
+        },
+        "total_interactions": {
+          "valor": 5,
+          "desglose": null
+        },
+        "ig_reels_avg_watch_time": {
+          "valor": 5622,
+          "desglose": null
+        },
+        "reels_skip_rate": {
+          "valor": 91.8,
+          "desglose": null
+        }
+      },
+      "errores": {}
+    },
+    {
+      "id": "18078224135481653",
+      "nombre": null,
+      "tipo": "REELS",
+      "formato": "VIDEO",
+      "fecha": "2026-11-26T18:03:20+0000",
+      "enlace": "https://www.instagram.com/reel/DgNtAGhB7Ge/",
+      "pie": "En muchos clubes de fútbol base, las cuotas se cobran por WhatsApp y se apuntan ",
+      "metricas": {
+        "views": {
+          "valor": 36,
+          "desglose": null
+        },
+        "reach": {
+          "valor": 23,
+          "desglose": null
+        },
+        "likes": {
+          "valor": 2,
+          "desglose": null
+        },
+        "comments": {
+          "valor": 0,
+          "desglose": null
+        },
+        "saved": {
+          "valor": 0,
+          "desglose": null
+        },
+        "shares": {
+          "valor": 0,
+          "desglose": null
+        },
+        "total_interactions": {
+          "valor": 4,
+          "desglose": null
+        },
+        "ig_reels_avg_watch_time": {
+          "valor": 7875,
+          "desglose": null
+        },
+        "reels_skip_rate": {
+          "valor": 66.7,
+          "desglose": null
+        }
+      },
+      "errores": {}
+    }
+  ],
+  "errores": {},
+  "perfil": {
+    "username": "mpai.technologies",
+    "followers_count": 59,
+    "follows_count": 144,
+    "media_count": 72
+  }
+}
