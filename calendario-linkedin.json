@@ -257,6 +257,21 @@
     ],
     "texto": "¿Con qué usuario entra tu agente de IA en el correo o en el CRM? Si la respuesta es «con el mío», hay un problema.\n\nLos grandes ya tratan a los agentes como a empleados. OpenAI da a sus agentes especialistas identidad, credenciales y accesos propios. Microsoft asigna a cada agente una identidad propia en Entra, su sistema de cuentas.\n\nEn una pyme no hace falta nada de eso para aplicar la idea. Un agente que entra en tu correo o en tu CRM necesita lo mismo que una persona nueva en la oficina:\n\n· Alta: una cuenta propia (nunca la tuya), solo los permisos que necesita y un responsable con nombre y apellidos.\n· Baja: el día que deja de usarse, se le quitan las claves.\n\nLo que no se hace:\n\n· Darle tu usuario y contraseña.\n· Compartir una misma clave entre varios agentes.\n· Dejarlo activo cuando ya nadie lo usa.\n\nSi nadie responde de un agente, respondes tú.\n\nSi ahora mismo tienes un agente o una automatización entrando con tu usuario, escríbeme por mensaje privado y vemos cómo separarlo.\n\nFuentes:\nhttps://openai.com/index/introducing-dots/\nhttps://learn.microsoft.com/es-es/entra/agent-id/what-is-microsoft-entra-agent-id\n\nMarco Pavón Cobo · MPAI-Technologies\nAutomatización y agentes de IA para pymes y asesorías.\n\n#pymes #asesorias #inteligenciaartificial"
   },
+  "2026-12-15": {
+    "dia": null,
+    "tema": "Prospecto MPAI-Technologies",
+    "imagenes": [
+      "carrusel-prospecto/slide-01.png",
+      "carrusel-prospecto/slide-02.png",
+      "carrusel-prospecto/slide-03.png",
+      "carrusel-prospecto/slide-04.png",
+      "carrusel-prospecto/slide-05.png",
+      "carrusel-prospecto/slide-06.png",
+      "carrusel-prospecto/slide-07.png",
+      "carrusel-prospecto/slide-08.png"
+    ],
+    "texto": "En muchas pymes se repite la misma escena: horas cada semana en tareas que se hacen igual una y otra vez (facturas, correos, citas, seguimiento de clientes) y ninguna idea clara de por dónde empezar con la IA.\n\nMi consejo: casi nunca hace falta un agente para empezar.\n\nPrimero se mapea el proceso. Luego se automatiza lo sencillo. Y solo después se añade IA donde de verdad aporta.\n\nEn el carrusel tienes cómo lo hago en MPAI-Technologies: la escalera de peldaños, ejemplos por sector y el método paso a paso. Todo empieza con una llamada gratuita de 20 minutos.\n\n¿Qué tarea te quita más tiempo a la semana?\n\nhttps://mpaitechnologies.es\n\nMarco Pavón Cobo · MPAI-Technologies\nAutomatización y agentes de IA para pymes y asesorías.\n\n#pymes #automatizacion #inteligenciaartificial"
+  },
   "2026-12-16": {
     "dia": 63,
     "tema": "Qué puede hacer tu agente sin preguntarte",

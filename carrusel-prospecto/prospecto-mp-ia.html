@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MPAI-Technologies · Prospecto</title>
+<meta name="claude:search" content="Folleto comercial de una sola página de una consultoría de automatización e IA para pymes españolas. Explica el problema, los servicios en escalera, ejemplos por sector, el método de trabajo y la oferta de entrada de diagnóstico. Diseño de tarjetas de colores con bandas alternas, tipo infografía o one-pager de ventas.">
+<style>
+/* VOICE: técnico cercano que habla claro a un dueño de pyme, sin humo.
+   IDEA: folleto de una sola página que se lee como infografía de tarjetas.
+   PICTURE: la escalera de valor (de lo aburrido y fiable al agente) como bloque central.
+   COLOUR and TYPE: neutro claro + teal, naranja, verde y rojo por bloque; caja de regla en azul; pila de sistema.
+   LAYOUT: hero, bandas alternas por sección, tarjetas que se apilan por debajo de 560 px. */
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#f3f6fa,#0e131a);
+  --band-a:light-dark(#eceff4,#121821);
+  --band-b:light-dark(#f7faff,#111a26);
+  --band-b2:light-dark(#e6effc,#152238);
+  --card:light-dark(#ffffff,#18212d);
+  --surface-2:light-dark(#f6f8fb,#1e2836);
+  --line:light-dark(#dde3ea,#2a3646);
+  --ink:light-dark(#121821,#e9eef5);
+  --muted:light-dark(#4a5868,#a7b3c2);
+  --teal:light-dark(#0f766e,#2dd4bf);--teal-soft:light-dark(#dcf3f0,#0f2e2c);--teal-ink:light-dark(#0b5852,#99f0e3);
+  --orange:light-dark(#c2410c,#fb923c);--orange-soft:light-dark(#fdeadf,#3a1f10);--orange-ink:light-dark(#8f300a,#fed2b3);
+  --green:light-dark(#15803d,#4ade80);--green-soft:light-dark(#e1f5e7,#0f2e1b);--green-ink:light-dark(#0f5f2d,#b6f3cb);--green-line:light-dark(#15803d,#4ade80);
+  --red:light-dark(#b91c1c,#f87171);--red-soft:light-dark(#fde5e5,#3a1414);--red-ink:light-dark(#8a1515,#fecaca);--red-line:light-dark(#b91c1c,#f87171);
+  --dark-surface:light-dark(#121821,#c9d4e2);--dark-ink:light-dark(#ffffff,#0e131a);
+  --rule-a:light-dark(#1d4ed8,#1e40af);--rule-b:light-dark(#2563eb,#2563eb);--rule-ink:#ffffff;
+  --rule-glow:light-dark(rgba(37,99,235,.35),rgba(37,99,235,.45));
+  --pill:#ffffff;--pill-ink:#1d4ed8;
+  --gap-bg:light-dark(#fff7d6,#3a3210);--gap-ink:light-dark(#6b4e00,#fde68a);--gap-line:light-dark(#d4a300,#caa300);
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 ui-sans-serif,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;overflow-x:clip}
+.wrap{max-width:1100px;margin:0 auto}
+section,header,footer{padding:clamp(32px,5vw,64px) max(5vw,16px)}
+section:nth-of-type(odd){background:var(--band-a)}
+section:nth-of-type(even){background:linear-gradient(180deg,var(--band-b),var(--band-b2))}
+h1{font-size:clamp(32px,6vw,52px);line-height:1.05;margin:.4em 0 .3em;text-wrap:balance}
+h1 em{font-style:normal;color:var(--teal)}
+h2{font-size:clamp(24px,3.6vw,34px);line-height:1.1;margin:0 0 .3em;text-wrap:balance;display:flex;gap:12px;align-items:center}
+.num{flex:none;display:inline-grid;place-items:center;width:38px;height:38px;border-radius:10px;background:var(--dark-surface);color:var(--dark-ink);font-size:16px}
+.lead{color:var(--muted);font-size:18px;max-width:62ch;margin:0 0 24px}
+.kicker{display:inline-block;background:var(--teal-soft);color:var(--teal-ink);padding:6px 14px;border-radius:99px;font-weight:700;font-size:14px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.tag{background:var(--card);border:1px solid var(--line);color:var(--ink);padding:6px 12px;border-radius:99px;font-size:14px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.card .ico{font-size:32px;line-height:1}
+.card h3{margin:10px 0 6px;font-size:19px}
+.card p{margin:0;color:var(--muted)}
+.rule{background:linear-gradient(135deg,var(--rule-a),var(--rule-b));color:var(--rule-ink);border-radius:20px;padding:clamp(24px,4vw,40px);box-shadow:0 18px 40px var(--rule-glow);margin-top:28px}
+.rule .q{font-size:clamp(22px,3.4vw,30px);font-weight:800;line-height:1.15;margin:0 0 10px}
+.rule p{margin:0;font-size:18px;max-width:64ch}
+.pill{display:inline-block;background:var(--pill);color:var(--pill-ink);border-radius:99px;padding:2px 12px;font-weight:800}
+.flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;align-items:stretch}
+.step{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--teal);border-radius:14px;padding:16px;position:relative}
+.step:nth-child(n+3){border-top-color:var(--orange)}
+.step:nth-child(n+5){border-top-color:var(--red)}
+.step .b{display:inline-block;font-size:13px;font-weight:700;padding:2px 10px;border-radius:99px;background:var(--teal-soft);color:var(--teal-ink)}
+.step:nth-child(n+3) .b{background:var(--orange-soft);color:var(--orange-ink)}
+.step:nth-child(n+5) .b{background:var(--red-soft);color:var(--red-ink)}
+.step h3{font-size:17px;margin:10px 0 4px}
+.step p{margin:0;color:var(--muted);font-size:15px}
+.step:not(:last-child)::after{content:"→";position:absolute;right:-12px;top:50%;transform:translateY(-50%);color:var(--muted);font-weight:700;z-index:1}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--surface-2);font-size:14px;color:var(--muted)}
+tr:last-child td{border-bottom:0}
+.badge{display:inline-block;font-size:13px;font-weight:700;padding:2px 10px;border-radius:99px;white-space:nowrap}
+.bg{background:var(--green-soft);color:var(--green-ink)}
+.bt{background:var(--teal-soft);color:var(--teal-ink)}
+.bo{background:var(--orange-soft);color:var(--orange-ink)}
+.note{font-size:14px;color:var(--muted);margin-top:10px}
+.callout{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--green-line);border-radius:12px;padding:14px 16px;margin-top:20px}
+.callout.good{background:var(--green-soft);color:var(--green-ink)}
+.callout.warn{background:var(--red-soft);color:var(--red-ink);border-left-color:var(--red-line)}
+.timeline{display:grid;gap:12px;counter-reset:f}
+.phase{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.phase .n{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--teal-soft);color:var(--teal-ink);font-weight:800}
+.phase h3{margin:0 0 2px;font-size:17px}
+.phase .when{font-size:13px;color:var(--orange-ink);background:var(--orange-soft);border-radius:99px;padding:1px 8px;margin-left:6px;font-weight:600;white-space:nowrap}
+.phase p{margin:0;color:var(--muted)}
+.checks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.check{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.check b{color:var(--green)}
+.check p{margin:4px 0 0;color:var(--muted);font-size:15px}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}
+summary{font-weight:700;cursor:pointer;min-height:24px}
+details p{margin:8px 0 0;color:var(--muted)}
+.gap{background:var(--gap-bg);color:var(--gap-ink);border:1px dashed var(--gap-line);border-radius:6px;padding:0 6px;font-weight:600;white-space:nowrap}
+.cta{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px;align-items:center}
+.contact{background:var(--card);color:var(--ink);border-radius:16px;padding:20px}
+.contact p{margin:6px 0}
+.contact a{color:var(--teal);font-weight:600}
+.btn{display:inline-flex;align-items:center;min-height:44px;margin-top:16px;background:var(--pill);color:var(--pill-ink);border-radius:12px;padding:10px 18px;font-weight:800;text-decoration:none}
+.btn:focus-visible,.contact a:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+footer{background:var(--dark-surface);color:var(--dark-ink);font-size:14px}
+footer p{margin:0;max-width:80ch}
+@media(max-width:860px){.flow{grid-template-columns:minmax(0,1fr)}.step:not(:last-child)::after{content:"↓";right:auto;left:50%;top:auto;bottom:-16px;transform:translateX(-50%)}.cta{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.grid3,.checks,.grid2{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:8.5em}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-7.8em;color:var(--muted);font-size:13px}}
+@media(prefers-reduced-motion:no-preference){.card,.step{transition:transform .2s}.card:hover,.step:hover{transform:translateY(-2px)}}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="wrap">
+  <span class="kicker">🤖 MPAI-Technologies · Automatización e IA para pymes</span>
+  <h1>Recupera las horas que se te van en <em>tareas que se repiten</em></h1>
+  <p class="lead">Diseño e implanto automatizaciones y agentes de IA para pymes y despachos españoles. Y te digo cuándo no necesitas un agente.</p>
+  <div class="tags">
+   <span class="tag">📥 Correos y formularios</span>
+   <span class="tag">🧾 Facturas y documentos</span>
+   <span class="tag">💬 Respuestas sobre tu documentación</span>
+   <span class="tag">📅 CRM y agenda</span>
+  </div>
+ </div>
+</header>
+
+<section>
+ <div class="wrap">
+  <h2><span class="num">1</span>¿Te suena alguna de estas?</h2>
+  <p class="lead">No son problemas de tecnología. Son horas de tu equipo que se van en copiar, pegar y repartir.</p>
+  <div class="grid3">
+   <div class="card"><div class="ico">📥</div><h3>Bandeja que no se vacía</h3><p>Alguien lee cada correo o formulario solo para decidir a quién se lo pasa.</p></div>
+   <div class="card"><div class="ico">🧾</div><h3>Datos que se teclean dos veces</h3><p>Facturas, albaranes o fichas que llegan en PDF y alguien pasa a mano al programa.</p></div>
+   <div class="card"><div class="ico">🔁</div><h3>Las mismas preguntas</h3><p>Clientes o compañeros que preguntan lo que ya está escrito en algún documento interno.</p></div>
+  </div>
+  <div class="rule">
+   <p class="q">¿Necesitas un agente de IA?</p>
+   <p>Casi nunca para empezar. La mayoría de lo que se pide como "un agente" se resuelve mejor con una <span class="pill">automatización sencilla</span> y, si hace falta, una consulta puntual a un modelo. Más barato, más fiable y más fácil de mantener.</p>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <h2><span class="num">2</span>Qué hago: una escalera, no un paquete</h2>
+  <p class="lead">Se empieza por lo aburrido y fiable. Solo se sube un peldaño cuando el anterior funciona y tu negocio lo pide.</p>
+  <div class="flow">
+   <div class="step"><span class="b">Peldaño 1</span><h3>Automatización sin IA</h3><p>Reglas claras que mueven datos entre tus programas.</p></div>
+   <div class="step"><span class="b">Peldaño 2</span><h3>Clasificar y extraer</h3><p>Un modelo lee el correo o la factura y saca lo que importa.</p></div>
+   <div class="step"><span class="b">Peldaño 3</span><h3>Responde con tus documentos</h3><p>Busca en tu documentación y contesta citando de dónde lo saca.</p></div>
+   <div class="step"><span class="b">Peldaño 4</span><h3>Agente que actúa</h3><p>Además de responder, apunta en el CRM o reserva en la agenda.</p></div>
+   <div class="step"><span class="b">Peldaño 5</span><h3>Varios agentes coordinados</h3><p>Uno reparte el trabajo y otros lo ejecutan. Solo si de verdad hace falta.</p></div>
+  </div>
+  <div class="callout good"><b>Agente</b>, en cristiano: un sistema que decide qué hacer y lo hace usando tus herramientas, no uno que solo contesta texto.</div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <h2><span class="num">3</span>Ejemplos por sector</h2>
+  <p class="lead">Procesos típicos que se pueden automatizar. El punto de partida real sale siempre del diagnóstico de tu caso.</p>
+  <table class="stack">
+   <thead><tr><th>Sector</th><th>Proceso</th><th>Qué se puede hacer</th><th>Peldaño</th></tr></thead>
+   <tbody>
+    <tr><td>🧮 Asesoría y gestoría</td><td>Documentación que mandan los clientes</td><td>Clasificar lo que llega por correo, extraer los datos de facturas y dejarlos listos para revisar</td><td><span class="badge bt">2</span></td></tr>
+    <tr><td>🦷 Clínica y consulta</td><td>Peticiones de cita y preguntas frecuentes</td><td>Ordenar solicitudes por tipo y urgencia, responder lo que ya está en tus protocolos y pasar el resto a recepción</td><td><span class="badge bo">3-4</span></td></tr>
+    <tr><td>🏠 Inmobiliaria</td><td>Contactos de portales y web</td><td>Recoger cada contacto en un solo sitio, cualificarlo y avisar al comercial que toca</td><td><span class="badge bg">1-2</span></td></tr>
+    <tr><td>🔧 Taller y servicio técnico</td><td>Presupuestos y seguimiento</td><td>Avisos automáticos de estado al cliente y registro ordenado de cada orden de trabajo</td><td><span class="badge bg">1</span></td></tr>
+    <tr><td>📦 Distribución y comercio</td><td>Pedidos y albaranes</td><td>Leer pedidos que llegan en PDF o correo y pasarlos al programa de gestión sin teclear</td><td><span class="badge bt">2</span></td></tr>
+   </tbody>
+  </table>
+  <p class="note">Son ejemplos de lo que es viable, no casos de clientes.</p>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <h2><span class="num">4</span>Cómo trabajo, paso a paso</h2>
+  <p class="lead">Sin tocar lo que ya te funciona y sin sorpresas en la factura.</p>
+  <div class="timeline">
+   <div class="phase"><div class="n">1</div><div><h3>Diagnóstico del proceso <span class="when">empieza con una llamada de 20 min, gratis</span></h3><p>Vemos juntos un proceso concreto: cuánto tiempo se lleva, dónde falla y si merece la pena automatizarlo. Si no sale la cuenta, te lo digo.</p></div></div>
+   <div class="phase"><div class="n">2</div><div><h3>Propuesta con coste estimado</h3><p>Qué se construye, en qué peldaño y cuánto cuesta funcionar cada mes, antes de darte un precio cerrado.</p></div></div>
+   <div class="phase"><div class="n">3</div><div><h3>Piloto en un solo proceso</h3><p>Se monta, se prueba con casos reales tuyos y se ajusta antes de ponerlo a trabajar.</p></div></div>
+   <div class="phase"><div class="n">4</div><div><h3>Entrega documentada</h3><p>Los flujos quedan en tus propias cuentas y te lo dejo documentado para que no dependas de mí.</p></div></div>
+   <div class="phase"><div class="n">5</div><div><h3>Mantenimiento opcional</h3><p>Vigilo que siga funcionando, corrijo y amplío cuando tu negocio lo pida.</p></div></div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <h2><span class="num">5</span>Hecho para funcionar, no para la demo</h2>
+  <p class="lead">Lo que separa una automatización que aguanta de una que se rompe al mes.</p>
+  <div class="checks">
+   <div class="check"><b>✓ Control de errores</b><p>Cada paso sabe qué hacer cuando algo falla.</p></div>
+   <div class="check"><b>✓ Salida validada</b><p>Se comprueba lo que produce el modelo antes de usarlo.</p></div>
+   <div class="check"><b>✓ Escalado a una persona</b><p>Si no está seguro, no improvisa: te lo pasa.</p></div>
+   <div class="check"><b>✓ Registro de decisiones</b><p>Queda apuntado qué hizo y por qué.</p></div>
+   <div class="check"><b>✓ Coste estimado antes</b><p>Sabes lo que te va a costar funcionar antes de firmar.</p></div>
+   <div class="check"><b>✓ Tus datos, con límites</b><p>El agente no toca tus sistemas directamente: pasa por una capa controlada.</p></div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <h2><span class="num">6</span>Lo que suele preocupar</h2>
+  <details><summary>"Es muy caro para una empresa de mi tamaño"</summary><p>Se empieza por un solo proceso con retorno medible. Si los números no salen, no se hace.</p></details>
+  <details><summary>"La IA se inventa cosas"</summary><p>Por eso se valida lo que responde y se pasa a una persona cuando no está seguro.</p></details>
+  <details><summary>"Ya lo probamos y no funcionó"</summary><p>Casi siempre falla por falta de control de errores y de registro, no por el modelo. Es justo lo que se cuida aquí.</p></details>
+  <details><summary>"¿Y si un día no estás?"</summary><p>Todo queda documentado y funcionando en tus propias cuentas.</p></details>
+  <details><summary>"Mis datos son confidenciales"</summary><p>El agente nunca entra directamente en tus sistemas: trabaja a través de una capa intermedia donde se fijan los límites de lo que puede ver y hacer.</p></details>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <h2><span class="num">7</span>Empieza por el diagnóstico</h2>
+  <div class="cta">
+   <div class="rule" style="margin-top:0">
+    <p class="q">Un proceso. Un diagnóstico. Una respuesta clara.</p>
+    <p>Elige el proceso que más horas le quita a tu equipo. Lo analizamos juntos y sales sabiendo si <span class="pill">merece la pena</span> automatizarlo, cómo y cuánto costaría. La primera llamada dura <span class="pill">20 minutos</span> y es gratis; el diagnóstico inicial, sin compromiso.</p>
+    <a class="btn" href="https://calendar.app.google/FuUqrQmMr9a8dP4J6" target="_blank" rel="noopener">📅 Reservar llamada</a>
+   </div>
+   <div class="contact">
+    <p><b>Marco Pavón · MPAI-Technologies</b></p>
+    <p>✉️ marco@mpaitechnologies.es</p>
+    <p>💬 WhatsApp <a href="https://wa.me/34931525368" target="_blank" rel="noopener">931 525 368</a></p>
+    <p>📅 <a href="https://calendar.app.google/FuUqrQmMr9a8dP4J6" target="_blank" rel="noopener">Reservar llamada de 20 min</a></p>
+    <p>🌐 <a href="https://mpaitechnologies.es" target="_blank" rel="noopener">mpaitechnologies.es</a></p>
+    <p class="note">Sant Fost de Campsentelles, Barcelona</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap"><p>MPAI-Technologies · Automatización y agentes de IA para pymes españolas. Los ejemplos por sector muestran procesos viables, no resultados de clientes; cada proyecto se dimensiona tras el diagnóstico.</p></div>
+</footer>
+
+<script>
+{new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true});
+for(const c of document.querySelectorAll('.stack td')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}
+</script>
+</body>
+</html>
