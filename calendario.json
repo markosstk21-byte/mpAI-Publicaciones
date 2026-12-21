@@ -1055,6 +1055,21 @@
     ],
     "pie": "Ahora sí: el aplazamiento de Verifactu está en el BOE.\n\nEn noviembre dijimos que un anuncio no es una norma y que la fecha que vale es la publicada. Ya hay fecha publicada.\n\nEl Real Decreto-ley 43/2026, en el BOE del 25 de noviembre, cambia el plazo para adaptar los programas de facturación. Según la nota informativa de la Agencia Tributaria, hay que tenerlos adaptados antes del 6 de octubre de 2028. Ya no hay dos fechas en 2027, una para sociedades y otra para el resto.\n\nPor qué esa fecha: coincide con el último plazo de la factura electrónica obligatoria entre empresas. Las dos obligaciones pasan a ir de la mano.\n\nLo que yo haría con el año extra:\n1. Ordenar cómo entran hoy tus facturas\n2. Preguntar a tu programa de facturación cuándo se adapta, y pedir la respuesta por escrito\n3. Preparar a la vez la factura electrónica, que llega en las mismas fechas\n\nUn año más no es un año menos de trabajo. Es un año para hacerlo sin prisa.\n\nFuentes: BOE-A-2026-24701 (boe.es) y nota informativa de la Agencia Tributaria sobre la ampliación del plazo de los sistemas de facturación (sede.agenciatributaria.gob.es).\n\nMarco · MPAI-Technologies\nAutomatización y agentes de IA para pymes.\n\n#verifactu #facturacion #asesorias #pymes #automatizacion"
   },
+  "2026-12-30": {
+    "dia": 71,
+    "tema": "7.500 avisos de brechas en un año: qué revisar en un despacho",
+    "imagenes": [
+      "carrusel-dia-71/slide-01.png",
+      "carrusel-dia-71/slide-02.png",
+      "carrusel-dia-71/slide-03.png",
+      "carrusel-dia-71/slide-04.png",
+      "carrusel-dia-71/slide-05.png",
+      "carrusel-dia-71/slide-06.png",
+      "carrusel-dia-71/slide-07.png",
+      "carrusel-dia-71/slide-08.png"
+    ],
+    "pie": "Más de 7.500 notificaciones de brechas de datos en doce meses. Lo dice la Agencia Española de Protección de Datos en una nota del 15 de diciembre.\n\nPara situarlo: en todo 2025 fueron 2.765, y solo en octubre de 2026 se recibieron 1.576, más de cinco veces las del mismo mes del año anterior. (Ojo con la comparación: son doce meses seguidos frente a un año natural. Y son avisos que recibe la Agencia, no sanciones.)\n\nLa AEPD añade que los ciberataques son más rápidos y sofisticados, en parte por el uso malicioso de la IA.\n\nUn despacho guarda DNI, nóminas, contratos y cuentas bancarias de decenas de clientes. Y el servidor donde corre su automatización también es un sitio por el que entrar: el 10 de diciembre se publicó un fallo grave en n8n (CVE-2026-149414) que permitía a quien podía crear y ejecutar flujos ejecutar código en el servidor. Está corregido desde la 2.49.2 y la 3.4.0.\n\nTres cosas para esta semana:\n\n1. Solo el acceso imprescindible, para personas y para automatizaciones\n2. Un registro de qué hizo cada automatización y cuándo\n3. Versión actualizada y una copia de seguridad que alguien haya probado a restaurar\n\nFuente: AEPD, nota de prensa del 15-12-2026 (aepd.es).\n\nMarco · MPAI Technologies\nAutomatización y agentes de IA para pymes.\n\n#automatizacion #inteligenciaartificial #pymes #asesorias #productividad"
+  },
   "2027-01-04": {
     "dia": 70,
     "tema": "Diciembre en cinco decisiones",
@@ -1069,5 +1084,20 @@
       "carrusel-dia-70/slide-08.png"
     ],
     "pie": "Diciembre, en cinco decisiones y no en cinco titulares:\n\n1. Verifactu se aplaza a octubre de 2028 → usa el año extra para ordenar cómo entran tus facturas\n2. Un agente con contraseña es un empleado más → su propia cuenta, lo justo de acceso y un responsable con nombre\n3. El decálogo de la AEPD → cinco preguntas antes de dejar actuar a cualquier agente\n4. Las vacaciones → una respuesta automática con fechas, urgencias y teléfono\n5. El cierre de enero → recordatorios que digan exactamente qué falta\n\nNinguna exige comprar nada.\n\nDiciembre no ha traído nada que comprar. Ha traído cosas que ordenar.\n\nEmpieza por la que más horas te quite. Si quieres repasarla con tu caso, escríbeme por mensaje privado.\n\nMarco · MPAI-Technologies\nAutomatización y agentes de IA para pymes.\n\n#automatizacion #inteligenciaartificial #pymes #asesorias #productividad"
+  },
+  "2027-01-05": {
+    "dia": 72,
+    "tema": "Un decreto, cuarenta clientes, un solo aviso",
+    "imagenes": [
+      "carrusel-dia-72/slide-01.png",
+      "carrusel-dia-72/slide-02.png",
+      "carrusel-dia-72/slide-03.png",
+      "carrusel-dia-72/slide-04.png",
+      "carrusel-dia-72/slide-05.png",
+      "carrusel-dia-72/slide-06.png",
+      "carrusel-dia-72/slide-07.png",
+      "carrusel-dia-72/slide-08.png"
+    ],
+    "pie": "Un decreto, cuarenta clientes, un solo aviso.\n\nEl Real Decreto-ley 42/2026, publicado en el BOE el 25 de noviembre, sube a diez días laborables el permiso por fallecimiento del cónyuge, la pareja de hecho o un familiar de primer grado de consanguinidad. Y el permiso por nacimiento pasa de diecinueve a veinte semanas por progenitor (treinta y cuatro en familias monoparentales). La semana adicional solo podrá solicitarse desde el 1 de marzo de 2027.\n\nCada cliente con plantilla querrá saber qué cambia para él. Y esto no necesita un agente:\n\n1. Una hoja con cada cliente y cuántos empleados tiene\n2. Un filtro: solo los clientes con plantilla\n3. Un correo que tú apruebas, enviado a esa lista\n\nLo que sigue haciendo una persona: los casos con convenio propio y las dudas de cada cliente.\n\nUna cautela: es un real decreto-ley y tiene que convalidarlo el Congreso. Antes de enviar nada, comprueba en el BOE que sigue en vigor.\n\nFuente: BOE, Real Decreto-ley 42/2026 (BOE-A-2026-24700).\n\nSi quieres ver cómo se montaría con tu cartera, escríbeme por mensaje privado.\n\nMarco · MPAI Technologies\nAutomatización y agentes de IA para pymes.\n\n#automatizacion #inteligenciaartificial #pymes #asesorias #productividad"
   }
 }

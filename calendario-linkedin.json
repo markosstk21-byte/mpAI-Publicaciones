@@ -365,6 +365,21 @@
     ],
     "texto": "Un sistema con IA se va a equivocar. La pregunta útil no es si falla, sino qué pasa exactamente el día que falle.\n\nLos cuatro fallos que veo de verdad y cómo se controlan:\n\n· Se inventa un dato → se valida la salida. Si el NIF no tiene forma de NIF, no pasa.\n· Se queda dando vueltas → límite de intentos y aviso.\n· El otro sistema no responde → el trabajo se guarda y se reintenta, sin duplicarse.\n· Falla en silencio → queda registrado qué entró, qué decidió y por qué.\n\nY la pieza que lo sostiene todo: cuando el sistema no está seguro, no adivina. Para y avisa a una persona, con el motivo.\n\nDiez facturas bien metidas valen más que cien mal metidas.\n\nAntes de firmar ninguna automatización, haz esta pregunta: ¿qué pasa cuando se equivoque? Si quieres saber cómo lo planteo yo en un proyecto, sígueme: es un tema al que vuelvo a menudo.\n\nMarco Pavón Cobo · MPAI-Technologies\nAutomatización y agentes de IA para pymes y asesorías.\n\n#pymes #asesorias #inteligenciaartificial"
   },
+  "2026-12-29": {
+    "dia": 71,
+    "tema": "7.500 avisos de brechas en un año: qué revisar en un despacho",
+    "imagenes": [
+      "carrusel-dia-71/slide-01.png",
+      "carrusel-dia-71/slide-02.png",
+      "carrusel-dia-71/slide-03.png",
+      "carrusel-dia-71/slide-04.png",
+      "carrusel-dia-71/slide-05.png",
+      "carrusel-dia-71/slide-06.png",
+      "carrusel-dia-71/slide-07.png",
+      "carrusel-dia-71/slide-08.png"
+    ],
+    "texto": "Más de 7.500 notificaciones de brechas de datos personales en doce meses. Lo dice la Agencia Española de Protección de Datos en su nota del 15 de diciembre.\n\nPara situarlo: en todo 2025 fueron 2.765. Solo en octubre de 2026 se recibieron 1.576, más de cinco veces las del mismo mes del año anterior. Una precaución al citarlo: compara doce meses seguidos con un año natural, y son avisos que recibe la Agencia, no sanciones.\n\nLa AEPD añade que los ciberataques son más rápidos y sofisticados, en parte por el uso malicioso de la IA.\n\nUna asesoría guarda DNI, nóminas, contratos y cuentas bancarias de decenas de clientes. Y el servidor donde corre su automatización también es una puerta: el 10 de diciembre se publicó un fallo grave en n8n (CVE-2026-149414) que permitía a un usuario con permiso para crear y ejecutar flujos ejecutar código en el servidor. Está corregido desde la 2.49.2 y la 3.4.0.\n\nTres cosas para esta semana:\n\n1. Solo el acceso imprescindible, para personas y para automatizaciones.\n2. Un registro de qué hizo cada automatización y cuándo.\n3. Versión actualizada y una copia de seguridad que alguien haya probado a restaurar.\n\n¿Quién puede crear flujos en vuestras automatizaciones hoy? Si no lo sabes de memoria, ya tienes la primera tarea.\n\nFuentes: AEPD, https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-recuerda-necesidad-reforzar-medidas-seguridad-ante-incremento-brechas-datos-personales · CVE-2026-149414, https://osv.dev/vulnerability/CVE-2026-149414\n\nMarco Pavón Cobo · MPAI-Technologies\nAutomatización y agentes de IA para pymes y asesorías.\n\n#pymes #asesorias #inteligenciaartificial"
+  },
   "2026-12-30": {
     "dia": 11,
     "tema": "Demo bonita vs. sistema que aguanta un lunes",
@@ -396,6 +411,21 @@
       "carrusel-dia-10/slide-09.png"
     ],
     "texto": "El truco no es que la IA «se aprenda» tus documentos. Es que busque el trozo correcto antes de contestar.\n\nEsa técnica se llama RAG. En lenguaje llano: cuando alguien pregunta, el sistema busca primero en tus documentos el fragmento que trata de eso y se lo pasa al modelo junto con la pregunta. El modelo responde con ese texto delante, no de memoria.\n\nPara una asesoría o una pyme, eso sirve para cosas muy concretas: responder dudas sobre el manual interno, sobre un convenio o sobre los procedimientos de la casa.\n\nLa señal de que está bien montado es justo la contraria de lo que parece: que sepa decir «esto no lo pone en el documento».\n\nUn sistema que siempre tiene respuesta no es más listo. Es más peligroso.\n\nSi tienes documentación que tu equipo consulta todos los días y quieres saber si esto te serviría, escríbeme por privado.\n\nMarco Pavón Cobo · MPAI-Technologies\nAutomatización y agentes de IA para pymes y asesorías.\n\n#pymes #asesorias #inteligenciaartificial"
+  },
+  "2027-01-05": {
+    "dia": 72,
+    "tema": "Un decreto, cuarenta clientes, un solo aviso",
+    "imagenes": [
+      "carrusel-dia-72/slide-01.png",
+      "carrusel-dia-72/slide-02.png",
+      "carrusel-dia-72/slide-03.png",
+      "carrusel-dia-72/slide-04.png",
+      "carrusel-dia-72/slide-05.png",
+      "carrusel-dia-72/slide-06.png",
+      "carrusel-dia-72/slide-07.png",
+      "carrusel-dia-72/slide-08.png"
+    ],
+    "texto": "Un decreto, cuarenta clientes, un solo aviso.\n\nEl Real Decreto-ley 42/2026, publicado en el BOE el 25 de noviembre, sube a diez días laborables el permiso por fallecimiento del cónyuge, la pareja de hecho o un familiar de primer grado de consanguinidad. El permiso por nacimiento pasa de diecinueve a veinte semanas por progenitor (treinta y cuatro en familias monoparentales), y la semana adicional solo podrá solicitarse desde el 1 de marzo de 2027.\n\nCada cliente con plantilla querrá saber qué cambia para él. Y para esto no hace falta un agente:\n\n1. Una hoja con cada cliente y cuántos empleados tiene.\n2. Un filtro: solo los clientes con plantilla.\n3. Un correo que tú apruebas, enviado a esa lista.\n\nLo que sigue haciendo una persona: los casos con convenio propio y las dudas de cada cliente.\n\nUna cautela: es un real decreto-ley y tiene que convalidarlo el Congreso. Antes de enviar nada, comprueba en el BOE que sigue en vigor.\n\n¿Cómo avisáis hoy a vuestros clientes de un cambio normativo: correo a todos, o uno a uno?\n\nFuente: https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24700\n\nMarco Pavón Cobo · MPAI-Technologies\nAutomatización y agentes de IA para pymes y asesorías.\n\n#pymes #asesorias #inteligenciaartificial"
   },
   "2027-01-08": {
     "dia": 17,
