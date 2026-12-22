@@ -48,6 +48,9 @@ def main():
             pieza = calendario[fecha]
             revisadas += 1
             problemas = problemas_del_pie(pieza.get(campo, ""), red)
+            if pieza.get("texto_pagina"):
+                problemas += [f"(página de empresa) {p}"
+                              for p in problemas_del_pie(pieza["texto_pagina"], red)]
             if problemas:
                 fallos += 1
                 etiqueta = pieza.get("dia") or pieza.get("id") or ""
