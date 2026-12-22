@@ -4,6 +4,9 @@ Publica en el perfil personal de Marco Pavón Cobo los mismos carruseles que van
 Instagram, con texto distinto. Va aparte de `publicar.py` a propósito: si LinkedIn
 falla, Instagram no se entera.
 
+La página de empresa va por otro camino, a través de Buffer: está explicada al final,
+en «La página de empresa».
+
 ---
 
 ## Lo que tienes que saber antes de empezar
@@ -156,10 +159,50 @@ temporales.
 
 ## Lo que NO hace este flujo
 
-- No publica en una página de empresa. No la tienes, y eso necesita otro permiso
-  distinto y aprobación de LinkedIn.
+- `publicar-linkedin.py` no publica en la página de empresa: de eso se encarga
+  `publicar-linkedin-pagina.py`.
 - No publica los reels. Se puede añadir después, con el mismo esquema.
 - No publica el carrusel como documento PDF nativo, que en LinkedIn suele rendir
   mejor que varias imágenes sueltas. Es la primera mejora que yo haría una vez esto
   lleve un par de semanas funcionando.
 - No envía invitaciones ni mensajes. Solo publica.
+
+---
+
+## La página de empresa
+
+LinkedIn no deja publicar como página con `w_member_social`. Exige
+`w_organization_social`, que solo concede tras revisar la empresa y la aplicación. Por
+eso la página se publica con Buffer, que ya tiene esa integración. `LI_TOKEN` no
+interviene y no cambia.
+
+`publicar-linkedin-pagina.py` lee el mismo `calendario-linkedin.json`, publica el mismo
+día que el perfil y apunta el resultado en `registro-linkedin-pagina.json`. Si una pieza
+necesita otra redacción para la página, añádele el campo `texto_pagina`.
+
+### Puesta en marcha
+
+1. Comprueba que eres superadministrador de la página. Buffer no admite otro rol.
+2. Crea una cuenta en Buffer y conecta la página de empresa, no tu perfil.
+3. En Buffer, *Settings → API*, crea una clave con los permisos `account:read`,
+   `posts:read`, `posts:write`, `assets:read` y `assets:write`.
+4. Guárdala en GitHub como **secreto** `BUFFER_API_KEY`.
+5. En Actions, lanza «Publicar en LinkedIn» con la casilla `comprobar_pagina`. Tiene que
+   salir el nombre de la página.
+6. Crea la **variable** `PUBLICAR_PAGINA_DE_VERDAD` con valor `1`. Hasta entonces solo
+   enseña lo que publicaría.
+
+`BUFFER_CHANNEL_ID` (variable) solo hace falta si conectas más de una página.
+
+**Ojo al lanzar el flujo a mano con una fecha:** intenta el perfil y la página. El que ya
+publicó esa fecha no repite, pero el otro sí la publica.
+
+### Si algo falla
+
+| Qué ves | Qué pasa |
+|---|---|
+| `401` | La clave de Buffer no vale. Crea otra y actualiza el secreto. |
+| `403` | A la clave le falta un permiso. Los permisos se eligen al crearla: hay que hacer otra. |
+| `Buffer ha perdido la conexión` | En Buffer, *Channels*, pulsa *Refresh* con tu cuenta de superadministrador. |
+| `no encuentro la página` | Conectaste el perfil en vez de la página, o no eres superadministrador. |
+| `estado: pendiente` en el registro | Buffer la aceptó pero aún no había salido. La siguiente ejecución lo comprueba. |

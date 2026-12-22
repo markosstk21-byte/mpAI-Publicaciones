@@ -23,6 +23,11 @@ on:
         type: boolean
         required: false
         default: false
+      comprobar_pagina:
+        description: "Solo comprobar Buffer y la página de empresa, sin publicar."
+        type: boolean
+        required: false
+        default: false
 
 concurrency:
   group: publicar-linkedin
@@ -33,7 +38,7 @@ permissions:
 
 jobs:
   publicar:
-    if: github.event.schedule != '13 8 * * 1' && github.event.inputs.validar_token != 'true'
+    if: github.event.schedule != '13 8 * * 1' && github.event.inputs.validar_token != 'true' && github.event.inputs.comprobar_pagina != 'true'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -62,6 +67,57 @@ jobs:
             git pull --rebase --autostash
             git push
           fi
+
+  # Página de empresa, a través de Buffer. Tiene su propio registro y su propio freno.
+  # Espera al trabajo del perfil para no subir los dos registros a la vez, pero se
+  # ejecuta aunque el del perfil falle.
+  publicar-pagina:
+    needs: publicar
+    if: ${{ !cancelled() && needs.publicar.result != 'skipped' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Publicar en la página
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          BUFFER_CHANNEL_ID: ${{ vars.BUFFER_CHANNEL_ID }}
+          PUBLICAR_DE_VERDAD: ${{ vars.PUBLICAR_PAGINA_DE_VERDAD }}
+          FECHA_FORZAR: ${{ github.event.inputs.fecha }}
+        run: python publicar-linkedin-pagina.py
+
+      # También si el paso anterior falla: el registro evita publicar dos veces.
+      - name: Guardar el registro
+        if: ${{ !cancelled() }}
+        run: |
+          if [[ -n "$(git status --porcelain registro-linkedin-pagina.json)" ]]; then
+            git config user.name "publicador"
+            git config user.email "publicador@users.noreply.github.com"
+            git add registro-linkedin-pagina.json
+            git commit -m "Registro de la página de LinkedIn del $(date +%F)"
+            git pull --rebase --autostash
+            git push
+          fi
+
+  comprobar-pagina:
+    if: github.event.inputs.comprobar_pagina == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Preguntar a Buffer por la página
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          BUFFER_CHANNEL_ID: ${{ vars.BUFFER_CHANNEL_ID }}
+        run: python publicar-linkedin-pagina.py --comprobar
 
   avisar-token:
     if: github.event.schedule == '13 8 * * 1'
