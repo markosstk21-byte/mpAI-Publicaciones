@@ -1040,6 +1040,23 @@
     ],
     "pie": "Antes de dejar que un agente de IA actúe por ti, cinco preguntas. No son mías: son de la Agencia Española de Protección de Datos.\n\n1. ¿Qué puede ver?\n2. ¿Qué puede recordar?\n3. ¿Qué puede hacer en mi nombre?\n4. ¿Dónde envía mis datos?\n5. ¿Afecta a alguien más?\n\nTres ideas del decálogo que valen oro en un negocio:\n\n· Leer no es lo mismo que enviar. Acceso mínimo: una carpeta o un calendario, no toda la cuenta.\n· En tu correo están tus clientes, y ellos no han decidido tratar con una IA. Que tú lo autorices no te da vía libre con sus datos.\n· Un correo o un PDF pueden llevar instrucciones ocultas para el agente. Si lee cosas de desconocidos, que no actúe hacia fuera sin preguntarte.\n\nY para el trabajo: solo los asistentes que autorice tu organización, y nada de conectar el correo del despacho a una cuenta personal de IA.\n\nFuente: AEPD, «Asistentes y agentes de IA. Que la IA actúe por ti, no sin ti. Decálogo para personas usuarias» (aepd.es, apartado Innovación y Tecnología).\n\nSi alguna de las cinco no tiene respuesta en la herramienta que ya usas, escríbeme por mensaje privado.\n\nMarco · MPAI-Technologies\nAutomatización y agentes de IA para pymes.\n\n#inteligenciaartificial #protecciondedatos #pymes #asesorias #agentesia"
   },
+  "2026-12-26": {
+    "dia": 73,
+    "tema": "Standia: del render de la agencia al presupuesto y los planos",
+    "imagenes": [
+      "carrusel-dia-73/slide-01.png",
+      "carrusel-dia-73/slide-02.png",
+      "carrusel-dia-73/slide-03.png",
+      "carrusel-dia-73/slide-04.png",
+      "carrusel-dia-73/slide-05.png",
+      "carrusel-dia-73/slide-06.png",
+      "carrusel-dia-73/slide-07.png",
+      "carrusel-dia-73/slide-08.png",
+      "carrusel-dia-73/slide-09.png",
+      "carrusel-dia-73/slide-10.png"
+    ],
+    "pie": "Una agencia te manda un render, una planta y un correo en alemán. ¿Quién lo convierte hoy en presupuesto y en planos?\n\nEn una empresa que monta stands, ese encargo pasa por varias manos: quien lee el correo, quien presupuesta, el dibujante, quien supervisa y carpintería. Cada paso a mano es una ocasión de error.\n\nStandia reparte ese trabajo entre agentes de IA (programas que hacen una tarea concreta y dejan apuntado lo que hacen):\n\n1. Leen el correo, el render y la planta, y contestan a la agencia en su idioma\n2. Preguntan lo que no está claro en vez de inventarlo\n3. Presupuestan con tus costes, tus márgenes y tu stock\n4. Sacan el despiece, los cortes y los planos A3 para el taller\n\nY una persona de tu equipo revisa y aprueba. Sin eso no sale nada.\n\nVa por módulos, así que puedes empezar solo por el que más horas te quite.\n\nLas pantallas son de la demo pública, con datos de ejemplo. Standia es una herramienta de IABusiness y la presento en colaboración con ellos.\n\n¿Montas stands para ferias de tecnología, automoción o industria? Escríbeme «STAND» por mensaje privado y te enseño la demo.\n\nMarco · MPAI-Technologies\nAutomatización y agentes de IA para pymes.\n\n#stands #ferias #montajedestands #automocion #inteligenciaartificial"
+  },
   "2026-12-28": {
     "dia": 66,
     "tema": "Ahora sí está en el BOE",
