@@ -368,20 +368,20 @@
     "texto_pagina": "Render, planta y un correo en alemán. Así puede empezar un stand, y a partir de ahí pasa por muchas manos: quien lee el correo, quien presupuesta, el dibujante, quien supervisa y carpintería.\n\nStandia es una herramienta con agentes de IA para empresas que construyen y montan stands en ferias de tecnología, automoción, industria y sectores cercanos.\n\nLo que hace, paso a paso:\n\n1. Lee el correo, el render y la planta, y contesta a la agencia en su idioma.\n2. Saca las medidas y cada elemento del stand. Lo que no está claro lo pregunta, no lo inventa.\n3. Presupuesta con los costes y márgenes de tu empresa y comprueba el stock en esas fechas.\n4. Sube el contacto y el presupuesto al CRM, el programa donde llevas tus clientes.\n5. Saca el despiece, los cortes de cada tablero y los planos A3 para el taller, con tu cajetín.\n\nEntre el presupuesto y la agencia siempre hay una persona de tu equipo que revisa y aprueba. Sin eso no sale nada.\n\nVa por módulos. Si lo que te frena es contestar a tiempo, se empieza por ahí. Si es la oficina técnica, por los planos.\n\nLas pantallas del carrusel son de la demo pública, con datos de ejemplo. Standia es una herramienta de IABusiness, que MPAI-Technologies presenta en colaboración con ellos.\n\nMira las pantallas y abre la demo guiada: https://mpaitechnologies.es/proyectos/standia.html\n\n¿Quieres verla con calma? Escríbenos por mensaje a la página.\n\nMPAI-Technologies\nAutomatización y agentes de IA para pymes.\n\n#stands #ferias #automocion #inteligenciaartificial"
   },
   "2026-12-28": {
-    "dia": 20,
-    "tema": "Lo que pasa cuando se equivoca",
+    "dia": 74,
+    "tema": "Mi oficina de agentes de IA",
     "imagenes": [
-      "carrusel-dia-20/slide-01.png",
-      "carrusel-dia-20/slide-02.png",
-      "carrusel-dia-20/slide-03.png",
-      "carrusel-dia-20/slide-04.png",
-      "carrusel-dia-20/slide-05.png",
-      "carrusel-dia-20/slide-06.png",
-      "carrusel-dia-20/slide-07.png",
-      "carrusel-dia-20/slide-08.png",
-      "carrusel-dia-20/slide-09.png"
+      "carrusel-oficina/slide-01.png",
+      "carrusel-oficina/slide-02.png",
+      "carrusel-oficina/slide-03.png",
+      "carrusel-oficina/slide-04.png",
+      "carrusel-oficina/slide-05.png",
+      "carrusel-oficina/slide-06.png",
+      "carrusel-oficina/slide-07.png",
+      "carrusel-oficina/slide-08.png",
+      "carrusel-oficina/slide-09.png"
     ],
-    "texto": "Un sistema con IA se va a equivocar. La pregunta útil no es si falla, sino qué pasa exactamente el día que falle.\n\nLos cuatro fallos que veo de verdad y cómo se controlan:\n\n· Se inventa un dato → se valida la salida. Si el NIF no tiene forma de NIF, no pasa.\n· Se queda dando vueltas → límite de intentos y aviso.\n· El otro sistema no responde → el trabajo se guarda y se reintenta, sin duplicarse.\n· Falla en silencio → queda registrado qué entró, qué decidió y por qué.\n\nY la pieza que lo sostiene todo: cuando el sistema no está seguro, no adivina. Para y avisa a una persona, con el motivo.\n\nDiez facturas bien metidas valen más que cien mal metidas.\n\nAntes de firmar ninguna automatización, haz esta pregunta: ¿qué pasa cuando se equivoque? Si quieres saber cómo lo planteo yo en un proyecto, sígueme: es un tema al que vuelvo a menudo.\n\nMarco Pavón Cobo · MPAI-Technologies\nAutomatización y agentes de IA para pymes y asesorías.\n\n#pymes #asesorias #inteligenciaartificial"
+    "texto": "He montado una oficina virtual con ocho agentes de IA y uno que coordina.\n\nNo están siempre encendidos ni deciden por mí. Trabajan por turnos, cuando se lo pido, y dejan notas en archivos de texto.\n\nLo más útil no es tener muchos. Es que cada uno tenga una tarea clara, que lo construido pase por un revisor y que quede por escrito lo que no pueden hacer.\n\nY no todo necesita un agente. Si los pasos son siempre los mismos, con una automatización basta.\n\nPuedes probar la demo aquí: https://markosstk21-byte.github.io/mpAI-Publicaciones/demo-oficina/ ¿Tienes una tarea que repites cada semana? Cuéntamela en un comentario y te digo si yo pondría un agente o no.\n\n#agentesdeIA #automatización #pymes"
   },
   "2026-12-29": {
     "dia": 71,
@@ -413,6 +413,22 @@
       "carrusel-dia-11/slide-09.png"
     ],
     "texto": "En una demo todo funciona. Los lunes a las nueve de la mañana, no siempre.\n\nSiete cosas separan una demostración de un sistema que puedes dejar funcionando solo:\n\n1. Control de errores.\n2. Límite de intentos.\n3. Validación de lo que sale.\n4. Paso a una persona cuando hay dudas.\n5. Registro de cada decisión.\n6. Coste calculado por ejecución.\n7. Documentación en tu propia cuenta, no en la del proveedor.\n\nNinguna se ve en la reunión de venta. Todas se notan el primer lunes.\n\nGuárdate la lista y úsala con cualquier propuesta que te llegue. Con la mía también. Y si quieres repasarla con una propuesta concreta, escríbeme por privado.\n\nMarco Pavón Cobo · MPAI-Technologies\nAutomatización y agentes de IA para pymes y asesorías.\n\n#pymes #asesorias #inteligenciaartificial"
+  },
+  "2026-12-31": {
+    "dia": 20,
+    "tema": "Lo que pasa cuando se equivoca",
+    "imagenes": [
+      "carrusel-dia-20/slide-01.png",
+      "carrusel-dia-20/slide-02.png",
+      "carrusel-dia-20/slide-03.png",
+      "carrusel-dia-20/slide-04.png",
+      "carrusel-dia-20/slide-05.png",
+      "carrusel-dia-20/slide-06.png",
+      "carrusel-dia-20/slide-07.png",
+      "carrusel-dia-20/slide-08.png",
+      "carrusel-dia-20/slide-09.png"
+    ],
+    "texto": "Un sistema con IA se va a equivocar. La pregunta útil no es si falla, sino qué pasa exactamente el día que falle.\n\nLos cuatro fallos que veo de verdad y cómo se controlan:\n\n· Se inventa un dato → se valida la salida. Si el NIF no tiene forma de NIF, no pasa.\n· Se queda dando vueltas → límite de intentos y aviso.\n· El otro sistema no responde → el trabajo se guarda y se reintenta, sin duplicarse.\n· Falla en silencio → queda registrado qué entró, qué decidió y por qué.\n\nY la pieza que lo sostiene todo: cuando el sistema no está seguro, no adivina. Para y avisa a una persona, con el motivo.\n\nDiez facturas bien metidas valen más que cien mal metidas.\n\nAntes de firmar ninguna automatización, haz esta pregunta: ¿qué pasa cuando se equivoque? Si quieres saber cómo lo planteo yo en un proyecto, sígueme: es un tema al que vuelvo a menudo.\n\nMarco Pavón Cobo · MPAI-Technologies\nAutomatización y agentes de IA para pymes y asesorías.\n\n#pymes #asesorias #inteligenciaartificial"
   },
   "2027-01-04": {
     "dia": 10,

@@ -1058,19 +1058,20 @@
     "pie": "Una agencia te manda un render, una planta y un correo en alemán. ¿Quién lo convierte hoy en presupuesto y en planos?\n\nEn una empresa que monta stands, ese encargo pasa por varias manos: quien lee el correo, quien presupuesta, el dibujante, quien supervisa y carpintería. Cada paso a mano es una ocasión de error.\n\nStandia reparte ese trabajo entre agentes de IA (programas que hacen una tarea concreta y dejan apuntado lo que hacen):\n\n1. Leen el correo, el render y la planta, y contestan a la agencia en su idioma\n2. Preguntan lo que no está claro en vez de inventarlo\n3. Presupuestan con tus costes, tus márgenes y tu stock\n4. Sacan el despiece, los cortes y los planos A3 para el taller\n\nY una persona de tu equipo revisa y aprueba. Sin eso no sale nada.\n\nVa por módulos, así que puedes empezar solo por el que más horas te quite.\n\nLas pantallas son de la demo pública, con datos de ejemplo. Standia es una herramienta de IABusiness y la presento en colaboración con ellos.\n\n¿Montas stands para ferias de tecnología, automoción o industria? Escríbeme «STAND» por mensaje privado y te enseño la demo.\n\nMarco · MPAI-Technologies\nAutomatización y agentes de IA para pymes.\n\n#stands #ferias #montajedestands #automocion #inteligenciaartificial"
   },
   "2026-12-28": {
-    "dia": 66,
-    "tema": "Ahora sí está en el BOE",
+    "dia": 74,
+    "tema": "Mi oficina de agentes de IA",
     "imagenes": [
-      "carrusel-dia-66/slide-01.png",
-      "carrusel-dia-66/slide-02.png",
-      "carrusel-dia-66/slide-03.png",
-      "carrusel-dia-66/slide-04.png",
-      "carrusel-dia-66/slide-05.png",
-      "carrusel-dia-66/slide-06.png",
-      "carrusel-dia-66/slide-07.png",
-      "carrusel-dia-66/slide-08.png"
+      "carrusel-oficina/slide-01.png",
+      "carrusel-oficina/slide-02.png",
+      "carrusel-oficina/slide-03.png",
+      "carrusel-oficina/slide-04.png",
+      "carrusel-oficina/slide-05.png",
+      "carrusel-oficina/slide-06.png",
+      "carrusel-oficina/slide-07.png",
+      "carrusel-oficina/slide-08.png",
+      "carrusel-oficina/slide-09.png"
     ],
-    "pie": "Ahora sí: el aplazamiento de Verifactu está en el BOE.\n\nEn noviembre dijimos que un anuncio no es una norma y que la fecha que vale es la publicada. Ya hay fecha publicada.\n\nEl Real Decreto-ley 43/2026, en el BOE del 25 de noviembre, cambia el plazo para adaptar los programas de facturación. Según la nota informativa de la Agencia Tributaria, hay que tenerlos adaptados antes del 6 de octubre de 2028. Ya no hay dos fechas en 2027, una para sociedades y otra para el resto.\n\nPor qué esa fecha: coincide con el último plazo de la factura electrónica obligatoria entre empresas. Las dos obligaciones pasan a ir de la mano.\n\nLo que yo haría con el año extra:\n1. Ordenar cómo entran hoy tus facturas\n2. Preguntar a tu programa de facturación cuándo se adapta, y pedir la respuesta por escrito\n3. Preparar a la vez la factura electrónica, que llega en las mismas fechas\n\nUn año más no es un año menos de trabajo. Es un año para hacerlo sin prisa.\n\nFuentes: BOE-A-2026-24701 (boe.es) y nota informativa de la Agencia Tributaria sobre la ampliación del plazo de los sistemas de facturación (sede.agenciatributaria.gob.es).\n\nMarco · MPAI-Technologies\nAutomatización y agentes de IA para pymes.\n\n#verifactu #facturacion #asesorias #pymes #automatizacion"
+    "pie": "He montado una oficina virtual con ocho agentes de IA y uno que coordina.\n\nNo están siempre encendidos ni deciden por mí. Trabajan por turnos, cuando se lo pido, y dejan notas en archivos de texto.\n\nLo más útil no es tener muchos. Es que cada uno tenga una tarea clara, que lo construido pase por un revisor y que quede por escrito lo que no pueden hacer.\n\nY no todo necesita un agente. Si los pasos son siempre los mismos, con una automatización basta.\n\nLa demo está en el enlace del perfil. ¿Tienes una tarea que repites cada semana? Cuéntamela en un comentario y te digo si yo pondría un agente o no.\n\n#agentesdeIA #automatización #pymes"
   },
   "2026-12-30": {
     "dia": 71,
@@ -1086,6 +1087,21 @@
       "carrusel-dia-71/slide-08.png"
     ],
     "pie": "Más de 7.500 notificaciones de brechas de datos en doce meses. Lo dice la Agencia Española de Protección de Datos en una nota del 15 de diciembre.\n\nPara situarlo: en todo 2025 fueron 2.765, y solo en octubre de 2026 se recibieron 1.576, más de cinco veces las del mismo mes del año anterior. (Ojo con la comparación: son doce meses seguidos frente a un año natural. Y son avisos que recibe la Agencia, no sanciones.)\n\nLa AEPD añade que los ciberataques son más rápidos y sofisticados, en parte por el uso malicioso de la IA.\n\nUn despacho guarda DNI, nóminas, contratos y cuentas bancarias de decenas de clientes. Y el servidor donde corre su automatización también es un sitio por el que entrar: el 10 de diciembre se publicó un fallo grave en n8n (CVE-2026-149414) que permitía a quien podía crear y ejecutar flujos ejecutar código en el servidor. Está corregido desde la 2.49.2 y la 3.4.0.\n\nTres cosas para esta semana:\n\n1. Solo el acceso imprescindible, para personas y para automatizaciones\n2. Un registro de qué hizo cada automatización y cuándo\n3. Versión actualizada y una copia de seguridad que alguien haya probado a restaurar\n\nFuente: AEPD, nota de prensa del 15-12-2026 (aepd.es).\n\nMarco · MPAI Technologies\nAutomatización y agentes de IA para pymes.\n\n#automatizacion #inteligenciaartificial #pymes #asesorias #productividad"
+  },
+  "2026-12-31": {
+    "dia": 66,
+    "tema": "Ahora sí está en el BOE",
+    "imagenes": [
+      "carrusel-dia-66/slide-01.png",
+      "carrusel-dia-66/slide-02.png",
+      "carrusel-dia-66/slide-03.png",
+      "carrusel-dia-66/slide-04.png",
+      "carrusel-dia-66/slide-05.png",
+      "carrusel-dia-66/slide-06.png",
+      "carrusel-dia-66/slide-07.png",
+      "carrusel-dia-66/slide-08.png"
+    ],
+    "pie": "Ahora sí: el aplazamiento de Verifactu está en el BOE.\n\nEn noviembre dijimos que un anuncio no es una norma y que la fecha que vale es la publicada. Ya hay fecha publicada.\n\nEl Real Decreto-ley 43/2026, en el BOE del 25 de noviembre, cambia el plazo para adaptar los programas de facturación. Según la nota informativa de la Agencia Tributaria, hay que tenerlos adaptados antes del 6 de octubre de 2028. Ya no hay dos fechas en 2027, una para sociedades y otra para el resto.\n\nPor qué esa fecha: coincide con el último plazo de la factura electrónica obligatoria entre empresas. Las dos obligaciones pasan a ir de la mano.\n\nLo que yo haría con el año extra:\n1. Ordenar cómo entran hoy tus facturas\n2. Preguntar a tu programa de facturación cuándo se adapta, y pedir la respuesta por escrito\n3. Preparar a la vez la factura electrónica, que llega en las mismas fechas\n\nUn año más no es un año menos de trabajo. Es un año para hacerlo sin prisa.\n\nFuentes: BOE-A-2026-24701 (boe.es) y nota informativa de la Agencia Tributaria sobre la ampliación del plazo de los sistemas de facturación (sede.agenciatributaria.gob.es).\n\nMarco · MPAI-Technologies\nAutomatización y agentes de IA para pymes.\n\n#verifactu #facturacion #asesorias #pymes #automatizacion"
   },
   "2027-01-04": {
     "dia": 70,
