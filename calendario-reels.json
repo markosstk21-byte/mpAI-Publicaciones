@@ -53,7 +53,7 @@
     "video": "reels-dia/09-reglas-de-seguridad.mp4",
     "pie": "Tres reglas antes de dar acceso a un agente a tus sistemas: que hable con tus datos a través de una capa intermedia, nunca directo; que no pueda escribir en la base de datos sin pasar por ahí; y que las tareas sensibles pidan confirmación humana.\n\nY una que ya es ley, no criterio: desde agosto de 2026 el Reglamento Europeo de IA exige que el usuario sepa que habla con un bot. Una frase en el saludo inicial basta, y no ponerla ya no es solo mala práctica.\n\nMarco · MPAI Technologies\nAutomatización y agentes de IA para pymes.\n\n#automatizacion #inteligenciaartificial #pymes #asesorias #seguridad"
   },
-  "2027-01-06": {
+  "2026-12-30": {
     "id": "10-horas-a-mano",
     "titulo": "¿Cuántas horas se te van a mano?",
     "video": "reels-dia/10-horas-a-mano.mp4",
