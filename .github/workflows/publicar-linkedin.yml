@@ -53,7 +53,7 @@ jobs:
           LI_PERSON_URN: ${{ secrets.LI_PERSON_URN }}
           LI_TOKEN_EXPIRA: ${{ vars.LI_TOKEN_EXPIRA }}
           BASE_URL: ${{ vars.BASE_URL }}
-          PUBLICAR_DE_VERDAD: ${{ vars.PUBLICAR_LINKEDIN_DE_VERDAD }}
+          PUBLICAR_DE_VERDAD: ${{ !contains(vars.CANALES_BUFFER, 'perfil') && vars.PUBLICAR_LINKEDIN_DE_VERDAD || '' }}
           FECHA_FORZAR: ${{ github.event.inputs.fecha }}
         run: python publicar-linkedin.py
 
@@ -86,7 +86,7 @@ jobs:
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           BUFFER_CHANNEL_ID: ${{ vars.BUFFER_CHANNEL_ID }}
-          PUBLICAR_DE_VERDAD: ${{ vars.PUBLICAR_PAGINA_DE_VERDAD }}
+          PUBLICAR_DE_VERDAD: ${{ !contains(vars.CANALES_BUFFER, 'pagina') && vars.PUBLICAR_PAGINA_DE_VERDAD || '' }}
           FECHA_FORZAR: ${{ github.event.inputs.fecha }}
         run: python publicar-linkedin-pagina.py
 
