@@ -103,6 +103,50 @@ jobs:
             git push
           fi
 
+  # Los vídeos que ese día salen como reel en Instagram. Va detrás de los
+  # carruseles para no subir registros a la vez, y corre aunque ellos fallen.
+  publicar-videos:
+    needs: [publicar, publicar-pagina]
+    if: ${{ !cancelled() && needs.publicar.result != 'skipped' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Vídeo en el perfil
+        env:
+          LI_TOKEN: ${{ secrets.LI_TOKEN }}
+          LI_PERSON_URN: ${{ secrets.LI_PERSON_URN }}
+          PUBLICAR_DE_VERDAD: ${{ vars.PUBLICAR_LINKEDIN_DE_VERDAD }}
+          FECHA_FORZAR: ${{ github.event.inputs.fecha }}
+        run: python publicar-linkedin-reels.py perfil
+
+      - name: Vídeo en la página
+        if: ${{ !cancelled() }}
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          BUFFER_CHANNEL_ID: ${{ vars.BUFFER_CHANNEL_ID }}
+          PUBLICAR_DE_VERDAD: ${{ vars.PUBLICAR_PAGINA_DE_VERDAD }}
+          FECHA_FORZAR: ${{ github.event.inputs.fecha }}
+        run: python publicar-linkedin-reels.py pagina
+
+      - name: Guardar el registro
+        if: ${{ !cancelled() }}
+        run: |
+          if [[ -n "$(git status --porcelain -- 'registro-linkedin*-videos.json')" ]]; then
+            git config user.name "publicador"
+            git config user.email "publicador@users.noreply.github.com"
+            git add -- 'registro-linkedin*-videos.json'
+            git commit -m "Registro de vídeos en LinkedIn del $(date +%F)"
+            git pull --rebase --autostash
+            git push
+          fi
+
   comprobar-pagina:
     if: github.event.inputs.comprobar_pagina == 'true'
     runs-on: ubuntu-latest

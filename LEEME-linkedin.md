@@ -161,7 +161,8 @@ temporales.
 
 - `publicar-linkedin.py` no publica en la página de empresa: de eso se encarga
   `publicar-linkedin-pagina.py`.
-- No publica los reels. Se puede añadir después, con el mismo esquema.
+- Los vídeos no los publica `publicar-linkedin.py`: lo hace `publicar-linkedin-reels.py`, con
+  `calendario-reels.json`, el mismo día que el reel, en el perfil y en la página.
 - No publica el carrusel como documento PDF nativo, que en LinkedIn suele rendir
   mejor que varias imágenes sueltas. Es la primera mejora que yo haría una vez esto
   lleve un par de semanas funcionando.
